@@ -1,0 +1,34 @@
+{
+  "title": "AI Audio Enhancer: Cookie Policy",
+  "description": "AI Audio Enhancer sets one cookie: the sign-in cookie that keeps you logged in. No advertising or tracking cookies are used.",
+  "h1": "Cookie policy",
+  "heroText": "A cookie is a small file a site stores in your browser. AI Audio Enhancer uses as few as possible, so that cleaning a recording with the [tool](/) leaves almost nothing behind.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "cookies-used",
+      "title": "Cookies the site sets",
+      "body": "One kind only.",
+      "items": [
+        {
+          "title": "Sign-in cookie",
+          "body": "Set when you sign in with Google. It keeps your session open so a plan you bought is recognised. Removed when you sign out or when it expires."
+        }
+      ]
+    },
+    {
+      "id": "not-used",
+      "title": "What the site does not do",
+      "body": "There are no advertising cookies, no cross-site trackers and no third-party analytics on these pages. Sign-in and checkout are run by their own services, whose use of data is covered by their policies."
+    },
+    {
+      "id": "your-choice",
+      "title": "Your choice",
+      "body": "Without the sign-in cookie the tool still works; you only stay signed out, so a paid plan is not attached. You can block or delete the cookie in your browser settings. What else the site keeps is in the [privacy policy](/privacy/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "title": "AI Audio Enhancer: Refund Policy",
+  "description": "How refunds work at AI Audio Enhancer: unused plan minutes and failed files are refunded, how to ask, and what happens to a cancelled plan.",
+  "h1": "Refund policy",
+  "heroText": "You pay for AI Audio Enhancer plans to clean speech files that the free [tool](/) cannot take. If a plan did not deliver that, this policy says when the money comes back.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "when-refunded",
+      "title": "When a plan is refunded",
+      "body": "A plan is refunded when the paid work did not happen.",
+      "items": [
+        {
+          "title": "Unused minutes",
+          "body": "A subscription or the 60-Minute Pack whose minutes are all still untouched when you ask."
+        },
+        {
+          "title": "A failed file",
+          "body": "A file within the plan's length and size limits that the paid process could not clean. Tell us on the [contact page](/contact/) rather than loading it again and again."
+        },
+        {
+          "title": "A renewal you did not expect",
+          "body": "A renewal charged after you had turned renewal off."
+        }
+      ]
+    },
+    {
+      "id": "not-refunded",
+      "title": "When there is no refund",
+      "body": "Minutes partly used on a one-time pack, a period of a subscription you simply did not use, and files outside a plan's limits are not refunded. Work on a wrongly loaded file counts as used."
+    },
+    {
+      "id": "how-to-ask",
+      "title": "How to ask",
+      "body": "Write through the form on the [contact page](/contact/) with the account email, the date and amount of the charge, and the reason. A refund goes back to the card or method you paid with."
+    },
+    {
+      "id": "cancelling",
+      "title": "Cancelling is not a refund",
+      "body": "Turning off renewal stops the next charge and costs nothing; the plan stays until the period ends. Plan details are on the [pricing page](/pricing/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage"
+  }
+}

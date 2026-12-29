@@ -1,0 +1,60 @@
+{
+  "title": "AI Audio Enhancer: Contact",
+  "description": "Write to AI Audio Enhancer about a result that looks wrong, a missing feature, a plan or billing question, or a privacy request, and what to include so it can be acted on.",
+  "h1": "Contact AI Audio Enhancer",
+  "heroText": "Use the form on this page to write to the person who runs this site. It is an independent site run by its owner, so every message is read by the one who can change the [tool](/).",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "what-to-write",
+      "title": "What to write about",
+      "body": "Most messages fall into one of four kinds.",
+      "items": [
+        {
+          "title": "A result that looks wrong",
+          "body": "Noise reduction left a hum, the voice sounds thin, or loudness normalization changed little. Name the browser and device you used."
+        },
+        {
+          "title": "A feature you need",
+          "body": "Another export format besides the plan's audio formats, a different file limit, or something the before and after preview should show."
+        },
+        {
+          "title": "A plan or billing question",
+          "body": "A charge you do not recognise, a cancellation, or which plan fits a podcast or voiceover workload. See the [pricing page](/pricing/) for the plans."
+        },
+        {
+          "title": "Privacy",
+          "body": "Ask what is held about you, or ask for your account and messages to be deleted. The [privacy policy](/privacy/) lists what the site keeps."
+        }
+      ]
+    },
+    {
+      "id": "what-to-include",
+      "title": "What to include",
+      "body": "A message can be acted on faster when it carries the details.",
+      "items": [
+        {
+          "title": "For a wrong result",
+          "body": "The kind of recording (interview, voiceover, podcast), its length and format, the browser and device, and the result you expected instead."
+        },
+        {
+          "title": "For billing",
+          "body": "The account email and the date and amount of the charge. Never send card numbers."
+        },
+        {
+          "title": "For a privacy request",
+          "body": "The account email the request is about, so the right record is found."
+        }
+      ]
+    },
+    {
+      "id": "what-to-expect",
+      "title": "What happens next",
+      "body": "Messages are answered in English by the site's owner, allow a few days for a reply. Nothing can be done about how a third-party recording was made before you loaded it, about other companies' tools, or about a card dispute already open with your bank."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "ContactPage"
+  }
+}

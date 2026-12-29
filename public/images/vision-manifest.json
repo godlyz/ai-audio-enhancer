@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-29T14:23:36.934Z",
+  "assets": {
+    "/images/home-podcaster.jpg": {
+      "path": "/images/home-podcaster.jpg",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [],
+      "contentDescription": "Two women at a table with boom-mounted microphones and headphones in a room with blue acoustic foam panels; one writes notes while the other listens.",
+      "subjectTags": [
+        "podcast",
+        "microphone",
+        "headphones",
+        "women",
+        "acoustic foam",
+        "recording"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 88,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-29T14:23:36.934Z",
+      "sourceEtag": "60d1d5ce5dcfdb34e2c9ffb102194a1e"
+    }
+  },
+  "vision": {
+    "lastVlmSuccessAt": "2026-12-29T14:23:36.934Z"
+  }
+}

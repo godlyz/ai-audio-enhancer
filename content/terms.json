@@ -1,0 +1,51 @@
+{
+  "title": "AI Audio Enhancer: Terms of Service",
+  "description": "The terms for using AI Audio Enhancer: what the tool does, how plans renew and end, what you may load, and the site's independent status.",
+  "h1": "Terms of service",
+  "heroText": "These terms govern the AI Audio Enhancer website and its [tool](/). The site is an independent site run by its owner, with no company, brand or payment provider behind it beyond the sign-in and checkout services it uses.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "the-service",
+      "title": "The service",
+      "body": "The tool removes background noise, brightens a muffled voice and levels loudness on a recorded speech file, on your device. It is made for voice recordings such as podcasts, interviews and voiceover, not for music."
+    },
+    {
+      "id": "plans",
+      "title": "Plans and payments",
+      "body": "Paid plans are described on the [pricing page](/pricing/) and its limits are part of these terms.",
+      "items": [
+        {
+          "title": "Renewal",
+          "body": "A monthly or yearly plan renews automatically at its regular price until you turn renewal off."
+        },
+        {
+          "title": "Ending a plan",
+          "body": "After you cancel, the plan runs to the end of the period paid for."
+        },
+        {
+          "title": "One-time purchases",
+          "body": "The 60-Minute Pack is paid once and never renews."
+        },
+        {
+          "title": "Refunds",
+          "body": "They follow the [refund policy](/refund/)."
+        }
+      ]
+    },
+    {
+      "id": "your-use",
+      "title": "What you may load",
+      "body": "Load only recordings you made yourself or have the right to process. Do not use the site unlawfully, to try to break into it, or to sell access to it as your own service."
+    },
+    {
+      "id": "as-is",
+      "title": "No warranty",
+      "body": "The site is provided as it is. Results differ from one recording to the next, and the owner is not liable for losses arising from a cleaned file or from the site being unavailable."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage"
+  }
+}
