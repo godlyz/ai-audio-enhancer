@@ -12,7 +12,9 @@ export function LegalShell({ route, content, config, sections, toolLine = true }
       <SiteHeader config={config} currentPath={route.path} />
       <main id="main" className="ae-page ae-legal">
         <HeroTool title={content.h1 ?? content.title} lead={content.heroText}>{null}</HeroTool>
+        <article>
         {sections}
+        </article>
         {toolLine ? (
           <p className="ae-legal-tool">
             Cleaning a recording needs no account: <a href="/#tool">open the free enhancer</a>.

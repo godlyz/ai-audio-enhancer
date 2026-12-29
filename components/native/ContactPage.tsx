@@ -21,7 +21,7 @@ export default function ContactPage({ content }: NativeRouteProps) {
           <div className="ae-contact-grid">
             {first ? (
               <div className="ae-contact-note">
-                <h2>{first.title}</h2>
+                <h2 id="what-to-write">{first.title}</h2>
                 {first.body ? <p>{inline(first.body)}</p> : null}
                 {first.items?.length ? (
                   <ul>{first.items.map((it) => <li key={it.title ?? it.body}>{it.title ? <strong>{it.title}: </strong> : null}{inline(it.body)}</li>)}</ul>
@@ -31,7 +31,9 @@ export default function ContactPage({ content }: NativeRouteProps) {
             <ContactForm language={"en"} />
           </div>
         </HeroTool>
+        <article>
         <CopySections sections={rest} />
+        </article>
       </main>
       <SiteFooter />
     </>

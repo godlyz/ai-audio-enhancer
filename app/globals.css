@@ -109,7 +109,7 @@
 /* Chrome ------------------------------------------------------------------ */
 .ss-header[data-chrome] {
   background: var(--surface);
-  border-bottom: 1px solid var(--line);
+  border-bottom: 0;
   position: sticky;
   top: 0;
   z-index: 40;
@@ -193,6 +193,7 @@
 
 .ss-footer-small {
   border-top: 1px solid rgba(230, 241, 240, 0.25);
+  --text-muted: #c9dada;
   color: #c9dada;
 }
 
@@ -644,6 +645,7 @@ a.ss-button {
 
 .ae-download:hover {
   background: #0a3d3b;
+  color: #ffffff;
 }
 
 .ae-message-error {
@@ -848,3 +850,54 @@ a.ss-button {
 
 /* FAQ rows: keep text off the painted edge */
 .ss-faq { padding-inline: max(16px, 1.25rem); }
+
+/* The recipe's tokens are unlayered, so the site's own palette is declared
+   unlayered too, after it: these win. */
+:root {
+    --background: #f4f6f5;
+    --surface: #ffffff;
+    --surface-alt: #e7eeee;
+    --text: #0c1f1e;
+    --text-muted: #4b5f5e;
+    --line: rgba(12, 31, 30, 0.14);
+    --accent: #0c4a47;
+    --accent-ink: #0c4a47;
+    --on-accent: #ffffff;
+    --accent-soft: #d9e8e6;
+    --accent-line: #0c4a47;
+    --secondary: #f0b441;
+    --secondary-ink: #3a2500;
+    --secondary-soft: #fdf0d5;
+    --secondary-line: #c98a0c;
+    --ok: #1f7a4d;
+    --warn: #9a6700;
+    --bad: #b3261e;
+    --ok-ink: #ffffff;
+    --warn-ink: #ffffff;
+    --bad-ink: #ffffff;
+    --ok-soft: #e2f3ea;
+    --warn-soft: #fbf1d6;
+    --bad-soft: #f9e3e1;
+    --ok-line: #1f7a4d;
+    --warn-line: #9a6700;
+    --bad-line: #b3261e;
+    --radius: 18px;
+    --radius-control: 12px;
+    --font-sans: "Public Sans", "Helvetica Neue", Arial, sans-serif;
+    --font-display: "Bitter", Georgia, "Times New Roman", serif;
+}
+
+/* Featured plan: light card, the page's own ink; the download's hover deepens its fill. */
+.ae-soon { color: var(--text-muted); }
+.ae-download:hover, .ae-download:hover * { color: var(--on-accent); }
+
+/* Hairlines out: the header and footer band are separated by tone, not rules */
+[data-chrome].ss-header, .ss-header[data-chrome] { border: 0; border-bottom: 0; box-shadow: none; background: var(--background); }
+.ss-header-row { border-bottom: 0; }
+.ss-footer-small { border-top: 0; }
+.ae-legal article p, .ae-legal article li, .ae-contact article p { max-inline-size: 80ch; }
+
+/* Plan body links stay inline words, never full-width flex rows. */
+.ae-pricing .ss-plan :is(p, li) a, .ae-pricing .ss-plan-features a, .ae-pricing .ss-plan-body a {
+  display: inline; inline-size: auto; min-inline-size: 0; block-size: auto; padding: 0; flex: 0 1 auto;
+}

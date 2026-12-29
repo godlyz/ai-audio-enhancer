@@ -32,7 +32,7 @@ export default function PricingPage({ route, content, config }: NativeRouteProps
           <p>{renderCopy(content.heroText)}</p>
         </header>
 
-        <section className="ae-section" aria-labelledby="ae-plans-title">
+        <section className="ae-section" id="plans" aria-labelledby="ae-plans-title">
           <h2 id="ae-plans-title">{plans?.title}</h2>
           <p className="ae-lede">{inline(plans?.body ?? "")}</p>
           <Plans periods={{ month: "Monthly", year: "Yearly" }}>
@@ -65,7 +65,7 @@ export default function PricingPage({ route, content, config }: NativeRouteProps
         </section>
 
         {comparison?.table ? (
-          <section className="ae-section ae-compare" aria-labelledby="ae-compare-title">
+          <section className="ae-section ae-compare" id="comparison" aria-labelledby="ae-compare-title">
             <h2 id="ae-compare-title">{comparison.title}</h2>
             <p className="ae-lede">{inline(comparison.body ?? "")}</p>
             <p className="ae-checked">
@@ -93,7 +93,7 @@ export default function PricingPage({ route, content, config }: NativeRouteProps
           </section>
         ) : null}
 
-        <CopySections sections={other} />
+        <CopySections sections={other} faq={content.faq} />
       </main>
       <SiteFooter config={config} />
     </>
