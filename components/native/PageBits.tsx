@@ -95,9 +95,9 @@ export function CopySections({ sections, faq, cards = [] }: { sections: CopySect
 }
 
 /** The page's last section: one action in the tool's own verb, back to this page's tool. */
-export function ToolClosing({ title, line, label }: { title: string; line?: string; label: string }) {
+export function ToolClosing({ id, title, line, label }: { id: string; title: string; line?: string; label: string }) {
   return (
-    <Closing id="closing" title={title} line={line} action={<a className="ss-primary ae-button-link" href="#tool">{label}</a>} />
+    <Closing id={id} title={title} line={line} action={<a className="ss-primary ae-button-link" href="#tool">{label}</a>} />
   );
 }
 

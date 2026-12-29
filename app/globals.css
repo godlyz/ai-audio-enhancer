@@ -845,3 +845,6 @@ a.ss-button {
 
 .ae-soon { color: var(--muted, #555); font-size: 0.95rem; }
 .ae-legal-tool { margin: var(--space-6, 2rem) 0; }
+
+/* FAQ rows: keep text off the painted edge */
+.ss-faq { padding-inline: max(16px, 1.25rem); }

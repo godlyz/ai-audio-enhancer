@@ -20,7 +20,7 @@ export default function HomePage() {
           <EnhanceTool t={t} />
         </HeroTool>
         <CopySections sections={SECTIONS} faq={home.faq} cards={["what-it-fixes", "made-for"]} />
-        {CLOSING ? <ToolClosing title={CLOSING.title} line={CLOSING.body} label={t.backToTop} /> : null}
+        {CLOSING ? <ToolClosing id={CLOSING.id} title={CLOSING.title} line={CLOSING.body} label={t.backToTop} /> : null}
       </main>
       <SiteFooter />
     </>
