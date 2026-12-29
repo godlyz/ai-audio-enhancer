@@ -51,6 +51,7 @@ const primary = {
   seek: "Seek",
   time: "Time",
   of: "of",
+  freeTrimNote: "The free tool cleans the first 20 minutes of a longer recording.",
   download: "Download cleaned file",
   downloadWav: "Download WAV",
   fileFormat: "MP3 320 kbps",

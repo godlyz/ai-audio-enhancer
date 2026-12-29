@@ -89,7 +89,7 @@ export function EnhanceTool({ t }: { t: UiStrings }) {
   const [noise, setNoise] = useState(6);
   const [brightness, setBrightness] = useState(6);
   const [progress, setProgress] = useState<Progress>({ stage: "noise", fraction: 0 });
-  const [result, setResult] = useState<{ channels: Channels; before: number; after: number; short: boolean } | null>(null);
+  const [result, setResult] = useState<{ channels: Channels; before: number; after: number; short: boolean; trimmed: boolean } | null>(null);
   const [originalUrl, setOriginalUrl] = useState<string | null>(null);
   const [cleanedUrl, setCleanedUrl] = useState<string | null>(null);
   const [active, setActive] = useState<"original" | "enhanced">("enhanced");
@@ -97,6 +97,7 @@ export function EnhanceTool({ t }: { t: UiStrings }) {
   const [time, setTime] = useState(0);
   const fileInput = useRef<HTMLInputElement>(null);
   const resultBox = useRef<HTMLDivElement>(null);
+  const FREE_SECONDS = 20 * 60;
   const job = useRef<{ cancelled: boolean } | null>(null);
   const originalAudio = useRef<HTMLAudioElement>(null);
   const enhancedAudio = useRef<HTMLAudioElement>(null);
@@ -192,14 +193,19 @@ export function EnhanceTool({ t }: { t: UiStrings }) {
     setErrorCode(undefined);
     setProgress({ stage: "noise", fraction: 0 });
     try {
-      const before = levelDb(file.channels.channels);
-      const cleaned = await enhance(file.channels, { noiseReduction: noise, brightness }, setProgress, control);
+      const limit = file.channels.sampleRate * FREE_SECONDS;
+      const trimmed = file.channels.channels.some((c) => c.length > limit);
+      const source: Channels = trimmed
+        ? { sampleRate: file.channels.sampleRate, channels: file.channels.channels.map((c) => c.subarray(0, limit)) }
+        : file.channels;
+      const before = levelDb(source.channels);
+      const cleaned = await enhance(source, { noiseReduction: noise, brightness }, setProgress, control);
       if (control.cancelled) return;
       const mp3 = await encodeMp3(cleaned, (fraction) => setProgress({ stage: "encode", fraction }), control);
       if (control.cancelled) return;
       const after = levelDb(cleaned.channels);
       const short = durationSeconds(file.channels) < 1;
-      setResult({ channels: cleaned, before, after, short });
+      setResult({ channels: cleaned, before, after, short, trimmed });
       setCleanedUrl(URL.createObjectURL(new Blob([mp3], { type: "audio/mpeg" })));
       setPhase("success");
       window.requestAnimationFrame(() => resultBox.current?.scrollIntoView({ block: "nearest", behavior: "smooth" }));
@@ -209,7 +215,8 @@ export function EnhanceTool({ t }: { t: UiStrings }) {
         setErrorCode("cancelled");
         return;
       }
-      fail(error instanceof TypeError ? "encoding" : "encoding");
+      console.error("enhance failed", error);
+      fail("encoding");
     } finally {
       if (job.current === control) job.current = null;
     }
@@ -386,6 +393,7 @@ export function EnhanceTool({ t }: { t: UiStrings }) {
                   <output className="ae-time" htmlFor="ae-seek">{clock(time)} / {clock(activeDuration)}</output>
                 </div>
                 {result.short ? <p className="ae-note">{t.emptyFile}</p> : null}
+                {result.trimmed ? <p className="ae-note">{t.freeTrimNote}</p> : null}
               </div>
               <div className="ae-download-row">
                 {cleanedUrl ? <a className="ae-download" href={cleanedUrl} download={`${stem}-enhanced.mp3`}>{t.download}</a> : null}

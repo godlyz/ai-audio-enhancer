@@ -214,7 +214,11 @@ async function denoise(x: Float32Array, reduction: number, sampleRate: number, o
   // The noise profile used for a frame comes from a little earlier in the recording, so speech that just
   // started is not mistaken for noise before the tracker has seen the room alone.
   const DELAY = Math.round(sampleRate * 0.9 / HOP);
-  const history: Float64Array<ArrayBuffer>[] = [];
+  // A ring of noise profiles, allocated once: keeping a new array per frame made a long recording
+  // allocate millions of them and stall the page's garbage collector.
+  const ring: Float64Array[] = [];
+  for (let i = 0; i <= DELAY; i++) ring.push(new Float64Array(BINS));
+  let ringPos = 0, ringFill = 0;
   const beta = 1 + reduction * 0.35;
   const floor = Math.max(0.012, 0.07 - reduction * 0.006);
   const rise = 1 + 0.02 * HOP / sampleRate * 6;
@@ -231,12 +235,13 @@ async function denoise(x: Float32Array, reduction: number, sampleRate: number, o
       const n = noise[k] * rise + 1e-12;
       noise[k] = power[k] < n ? power[k] : n;
     }
-    let profile = noise;
+    let profile: Float64Array<ArrayBufferLike> | null = noise;
     if (DELAY > 0) {
-      const snap = new Float64Array(BINS);
+      const snap = ring[ringPos];
       snap.set(noise);
-      history.push(snap);
-      if (history.length > DELAY + 1) profile = history.shift()!;
+      ringPos = (ringPos + 1) % ring.length;
+      if (ringFill < ring.length) ringFill++;
+      if (ringFill === ring.length) profile = ring[ringPos];
     }
     for (let k = 0; k < BINS; k++) {
       const p = power[k] + 1e-12;
