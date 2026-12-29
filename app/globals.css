@@ -843,6 +843,7 @@ a.ss-button {
 .ae-pricing .ss-plan .ss-plan-terms, .ae-pricing .ss-plan a, .ae-pricing .ss-plan .ss-plan-price, .ae-pricing .ss-plan .ss-plan-features { color: var(--text); }
 .ss-plan .ss-btn.ss-btn-primary { background: var(--accent); color: var(--on-accent); border: 2px solid var(--accent); min-height: 44px; }
 .ss-plan .ss-btn.ss-btn-primary:hover { background: #ffd066; border-color: #ffd066; }
+.ss-plan-action > * { flex: 1 1 auto; inline-size: auto; min-inline-size: 0; }
 :is(.ss-plan-features, .ss-lead, .ss-section p, .ss-faq) a { display: inline; width: auto; inline-size: auto; }
 
 .ae-soon { color: var(--muted, #555); font-size: 0.95rem; }
