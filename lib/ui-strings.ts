@@ -53,7 +53,7 @@ const primary = {
   of: "of",
   download: "Download cleaned file",
   downloadWav: "Download WAV",
-  fileFormat: "MP3 128 kbps",
+  fileFormat: "MP3 320 kbps",
   wavFormat: "WAV 16-bit",
   newFile: "Clean another recording",
   emptyFile: "This recording has no audio in it, so the cleaned file is a short silent placeholder.",

@@ -330,9 +330,9 @@ export function EnhanceTool({ t }: { t: UiStrings }) {
           {phase === "working" ? (
             <PrimaryAction className="ae-secondary" onClick={cancel}>{t.cancel}</PrimaryAction>
           ) : phase === "error" ? (
-            <PrimaryAction onClick={() => (file ? void run() : fileInput.current?.click())}>{file ? t.retry : t.chooseFile}</PrimaryAction>
+            <PrimaryAction data-jtbd-action="" data-tool-primary="" data-tool-action="primary" onClick={() => (file ? void run() : fileInput.current?.click())}>{file ? t.retry : t.chooseFile}</PrimaryAction>
           ) : (
-            <PrimaryAction aria-disabled={!ready} onClick={() => { if (ready) void run(); else fileInput.current?.click(); }} hint={ready ? undefined : t.addFileFirst}>
+            <PrimaryAction data-jtbd-action="" data-tool-primary="" data-tool-action="primary" aria-disabled={!ready} onClick={() => { if (ready) void run(); else fileInput.current?.click(); }} hint={ready ? undefined : t.addFileFirst}>
               {t.enhance}
             </PrimaryAction>
           )}
