@@ -68,6 +68,8 @@ const primary = {
   navHome: "Enhancer",
   navPricing: "Pricing",
   navContact: "Contact",
+  menuLabel: "Menu",
+  footerNavLabel: "Site pages",
   account: "Account",
   footerGroupsTitle: "Site pages",
   backToTop: "Back to the enhancer",
@@ -79,6 +81,7 @@ const primary = {
   contactSending: "Sending",
   contactSent: "Your message is stored. We reply to the email you gave.",
   contactFailed: "The message could not be stored. Check your connection and try again.",
+  checkedOn: "Checked",
   contactInvalid: "Add an email address and a message first.",
   contactRequired: "Required",
 } satisfies Record<string, string>;

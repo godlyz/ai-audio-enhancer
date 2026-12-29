@@ -1,34 +1,25 @@
 {
-  "title": "AI Audio Enhancer: Cookie Policy",
-  "description": "AI Audio Enhancer sets one cookie: the sign-in cookie that keeps you logged in. No advertising or tracking cookies are used.",
-  "h1": "Cookie policy",
-  "heroText": "A cookie is a small file a site stores in your browser. AI Audio Enhancer uses as few as possible, so that cleaning a recording with the [tool](/) leaves almost nothing behind.",
+  "title": "Cookie Policy — AI Audio Enhancer",
+  "description": "Cookie Policy for AI Audio Enhancer: data practices, commitments, and how to reach the operator.",
+  "h1": "Cookie Policy",
+  "heroText": "This page states the cookie policy for AI Audio Enhancer. Practices change only after this page is updated.",
   "ctas": [],
   "sections": [
     {
-      "id": "cookies-used",
-      "title": "Cookies the site sets",
-      "body": "One kind only.",
-      "items": [
-        {
-          "title": "Sign-in cookie",
-          "body": "Set when you sign in with Google. It keeps your session open so a plan you bought is recognised. Removed when you sign out or when it expires."
-        }
-      ]
+      "id": "cookies",
+      "title": "Cookies",
+      "body": "This site uses no non-essential cookies, so no consent banner is required. If analytics or advertising cookies are ever introduced, this policy will be updated first and consent collected as described. To learn which pages help visitors, the live site counts page views and clicks in aggregate. These counts use no cookies, no visitor or session identifier and no storage on your device; individual counts are not linked to each other or to you, and browsers that send Do Not Track or Global Privacy Control are not counted."
     },
     {
-      "id": "not-used",
-      "title": "What the site does not do",
-      "body": "There are no advertising cookies, no cross-site trackers and no third-party analytics on these pages. Sign-in and checkout are run by their own services, whose use of data is covered by their policies."
-    },
-    {
-      "id": "your-choice",
-      "title": "Your choice",
-      "body": "Without the sign-in cookie the tool still works; you only stay signed out, so a paid plan is not attached. You can block or delete the cookie in your browser settings. What else the site keeps is in the [privacy policy](/privacy/)."
+      "id": "non-affiliation",
+      "title": "Non-Affiliation",
+      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "WebPage"
+    "@type": "WebPage",
+    "name": "Cookie Policy",
+    "dateModified": "2026-12-29"
   }
 }

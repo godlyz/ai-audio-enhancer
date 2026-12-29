@@ -214,7 +214,7 @@ async function denoise(x: Float32Array, reduction: number, sampleRate: number, o
   // The noise profile used for a frame comes from a little earlier in the recording, so speech that just
   // started is not mistaken for noise before the tracker has seen the room alone.
   const DELAY = Math.round(sampleRate * 0.9 / HOP);
-  const history: Float64Array[] = [];
+  const history: Float64Array<ArrayBuffer>[] = [];
   const beta = 1 + reduction * 0.35;
   const floor = Math.max(0.012, 0.07 - reduction * 0.006);
   const rise = 1 + 0.02 * HOP / sampleRate * 6;

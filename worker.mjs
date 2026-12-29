@@ -1,3 +1,4 @@
+import { siteApi } from "./backend/site-api.mjs";
 // CSP script-src (CSP_SCRIPT_SRC wrangler var):
 //   unset / anything else -> no script-src of either kind (the default). The
 //                            enforced header still carries base-uri,
@@ -196,8 +197,29 @@ async function retainedStyle(request, response, env, ctx) {
   return response;
 }
 
+// The API this Worker answers beyond the pages: contact, plan and payment status, and the kit's
+// sign-in and relay routes under /api/ (backend/site-api.mjs).
+export const API_ROUTES = [
+  "/api/_site/contact",
+  "/api/_site/events",
+  "/api/_site/plan",
+  "/api/pay/plan",
+  "/api/pay/status",
+  "/api/pay/checkout",
+  "/api/pay/return",
+  "/api/pay/webhook",
+  "/api/pay/portal",
+];
+
 export default {
   async fetch(request, env, ctx) {
+    const { pathname } = new URL(request.url);
+    if (API_ROUTES.includes(pathname)) {
+      const api = await siteApi(request, env, ctx);
+      if (api) return api;
+    }
+    const api = await siteApi(request, env, ctx);
+    if (api) return api;
     const secureUrl = httpsRedirectFor(request.url);
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
     const canonical = publicHostRedirect(request, env);

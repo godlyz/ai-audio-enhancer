@@ -22,6 +22,12 @@ binding = "CF_VERSION_METADATA"
 NEXT_PUBLIC_SITE_URL = "https://prj-e922034c-227-ai-audio-enhanc.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "production"
 
+[[env.preview.d1_databases]]
+binding = "DB"
+database_name = "ai-audio-enhancer-db-preview"
+database_id = "1135b199-3d48-460b-9b41-b721fb434de8"
+migrations_dir = "migrations"
+
 [env.preview]
 name = "ai-audio-enhancer-preview"
 workers_dev = true
@@ -41,6 +47,12 @@ binding = "CF_VERSION_METADATA"
 [env.preview.vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-e922034c-227-ai-audio-enhanc.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "preview"
+
+[[env.production.d1_databases]]
+binding = "DB"
+database_name = "ai-audio-enhancer-db-prod"
+database_id = "790f3c2d-93e5-4ddf-a39e-090ca4f27445"
+migrations_dir = "migrations"
 
 [env.production]
 name = "ai-audio-enhancer"
