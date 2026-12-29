@@ -367,8 +367,8 @@ export function EnhanceTool({ t }: { t: UiStrings }) {
               <p className="ae-result-title">{t.resultTitle}</p>
               <div className="ae-compare" data-compare="active">
                 <div className="ae-clips" role="group" aria-label={t.resultTitle}>
-                  <button type="button" className="ae-clip" data-clip="original" aria-pressed={active === "original"} onClick={() => playClip("original")}>{t.original}</button>
-                  <button type="button" className="ae-clip" data-clip="enhanced" aria-pressed={active === "enhanced"} onClick={() => playClip("enhanced")}>{t.resultTitle}</button>
+                  <button type="button" className="ae-clip" data-clip="original" aria-pressed={playing && active === "original"} onClick={() => playClip("original")}>{t.original}</button>
+                  <button type="button" className="ae-clip" data-clip="enhanced" aria-pressed={playing && active === "enhanced"} onClick={() => playClip("enhanced")}>{t.resultTitle}</button>
                 </div>
                 <div className="ae-wave-wrap" data-clip-active={active}>
                   <Waveform values={wave} className="ae-wave" />
