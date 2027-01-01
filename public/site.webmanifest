@@ -1,0 +1,16 @@
+{
+  "name": "AI Audio Enhancer",
+  "short_name": "AI Audio Enhancer",
+  "description": "Enhance speech recordings in your browser with AI Audio Enhancer: remove noise, fix muffled audio and level volume with no sign-up, no queue and no upload.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#0c4a47",
+  "theme_color": "#0c4a47",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

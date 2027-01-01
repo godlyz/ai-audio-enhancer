@@ -1,0 +1,50 @@
+:root{--background:#F4F6F5;--surface:#FFFFFF;--surface-alt:#E7EEEE;--text:#0C1F1E;--paper:#FFFFFF;--paper-alt:#F4F6F5;--ink:#0C1F1E;--accent:#0C4A47;--on-accent:#FFFFFF;--secondary:#F0B441;--secondary-ink:#3A2500;--line:rgba(12,31,30,.14);--radius:14px;--control-edge:#5E7B77;--wave:#0C4A47;--wave-original:#7FA39E}
+html{background:var(--background);color:var(--text)}
+body{font-family:var(--font);line-height:1.6}
+h1,h2,h3{font-family:var(--headingFont);font-weight:600;letter-spacing:0;text-wrap:balance}
+p{text-wrap:pretty}
+.ss-hero-head h1,.ss-section>h2{color:var(--text)}
+.ss-tool,.band,.card,.ss-hero-intro p,.ss-plans,.ss-faq,figure{background:var(--paper);color:var(--ink)}
+.ss-tool{border-radius:var(--radius);border:0;box-shadow:none}
+.ss-drop{border:2px dashed var(--control-edge);border-radius:calc(var(--radius) - 6px);background:var(--paper);color:var(--ink)}
+.ss-drop:hover{border-color:var(--accent)}
+.ss-drop.is-over{border-color:#C98A12;border-style:solid;background:#FFF4DE}
+.ss-drop .ss-choose{background:var(--ink);color:var(--paper);border:0;border-radius:10px;min-height:48px}
+.ss-drop .ss-choose:hover{background:#263B37}
+.ss-drop .ss-choose:active{background:#0C1513;transform:scale(.98)}
+button.ss-primary{background:var(--accent);color:var(--on-accent);border:0;border-radius:10px;min-height:48px;box-shadow:none}
+button.ss-primary:hover{background:#E3A52F}
+button.ss-primary:active{background:#D5961F;transform:scale(.98)}
+button.ss-primary[aria-disabled=true]{opacity:.45;cursor:not-allowed}
+button.ss-primary[aria-disabled=true]:hover{background:var(--accent)}
+button.ss-secondary{background:var(--paper);color:var(--ink);border:2px solid var(--ink);border-radius:10px;min-height:48px}
+button.ss-secondary:hover{background:var(--paper-alt)}
+button.ss-secondary:active{background:#CFDBD8}
+button.ss-secondary[aria-pressed=true]{background:var(--secondary);border-color:#132220}
+button:focus-visible,.ss-drop:focus-within,summary:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--secondary);outline-offset:2px}
+input,select,textarea{border:2px solid var(--control-edge);border-radius:10px;background:var(--paper);color:var(--ink);min-height:48px}
+input:hover,select:hover,textarea:hover{border-color:var(--ink)}
+input[type=range]{appearance:none;border:0;background:transparent;height:32px}
+input[type=range]::-webkit-slider-runnable-track{height:6px;background:#B9CCC8;border-radius:3px}
+input[type=range]::-moz-range-track{height:6px;background:#B9CCC8;border-radius:3px}
+input[type=range]::-webkit-slider-thumb{appearance:none;width:20px;height:20px;border-radius:50%;background:var(--accent);border:2px solid var(--ink);margin-top:-7px}
+input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:var(--accent);border:2px solid var(--ink)}
+input[type=range]:hover::-webkit-slider-thumb{width:22px;height:22px;margin-top:-8px}
+select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--ink) 50%),linear-gradient(135deg,var(--ink) 50%,transparent 50%);background-position:calc(100% - 20px) 50%,calc(100% - 14px) 50%;background-size:6px 6px;background-repeat:no-repeat;padding-right:36px}
+.ss-tool-more summary{cursor:pointer;min-height:44px;color:var(--ink)}
+.ss-tool-more summary:hover{color:#0C4A47}
+.wave{display:block;width:100%;height:72px}
+.wave-bar{fill:var(--wave)}
+.wave-original .wave-bar{fill:var(--wave-original)}
+.wave-enter{animation:wave-in 200ms cubic-bezier(.3,0,.2,1) both}
+@keyframes wave-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.progress{height:8px;background:var(--paper-alt);border-radius:4px}
+.progress>span{display:block;height:100%;background:var(--accent);border-radius:4px;transition:width 300ms ease}
+.card{border-radius:var(--radius);border:0;box-shadow:none}
+.band{color:var(--ink)}
+table{background:var(--paper);color:var(--ink)}
+th{background:var(--paper-alt)}
+td,th{font-variant-numeric:tabular-nums}
+a.quiet{text-decoration:underline;text-underline-offset:3px;color:inherit}
+a.quiet:hover{color:#0C4A47}
+@media (prefers-reduced-motion:reduce){.wave-enter{animation:none}.progress>span{transition:none}button.ss-primary:active,.ss-drop .ss-choose:active{transform:none}}

@@ -1,0 +1,367 @@
+{
+  "title": "AI Audio Enhancer: Clean Voice Recordings in Your Browser",
+  "description": "Remove background noise, fix muffled speech and level loudness in your voice recordings. Free AI audio enhancer, no sign-up, processed in your browser.",
+  "h1": "AI Audio Enhancer",
+  "heroText": "Drop in a voice recording and this AI audio enhancer removes background noise, clears up muffled speech and sets an even loudness. Switch between the original and the cleaned file, then download it. Everything runs in your browser, so your audio stays on your device. Free for files up to 20 minutes, with no sign-up.",
+  "ctas": [
+    {
+      "label": "Enhance my recording",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "See the plans",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-it-fixes",
+      "title": "What it fixes",
+      "body": "Four problems show up in nearly every recording made at home or in a hotel room. The tool works on all of them in a single pass, with nothing to set up first.",
+      "items": [
+        {
+          "title": "Background noise",
+          "body": "Fans, air conditioning, computer hum and traffic through a window sit under the whole recording. The tool lowers this steady noise so the voice stands in front of it instead of inside it."
+        },
+        {
+          "title": "Muffled audio",
+          "body": "A voice recorded too far from the microphone, or through a closed laptop lid, loses its edge. The tool brings back the upper part of the voice, so consonants like s, t and k become audible again."
+        },
+        {
+          "title": "Uneven loudness",
+          "body": "A speaker who leans away from the mic or drops their voice forces listeners to keep reaching for the volume control. The tool brings quiet and loud passages to one steady listening level."
+        },
+        {
+          "title": "Room echo",
+          "body": "Bare walls and hard floors leave a short tail after every word. The tool reduces this echo. A long, church-like reverberation in a large empty room is the hardest case, and some of it may remain."
+        }
+      ]
+    },
+    {
+      "id": "how-to",
+      "title": "How to enhance a recording",
+      "body": "There is one path from a rough take to a file you can publish.",
+      "steps": [
+        {
+          "title": "Add your recording",
+          "body": "Drop an audio file of speech onto the page, such as a podcast episode, an interview or a voiceover take."
+        },
+        {
+          "title": "Let it process",
+          "body": "The file is cleaned on your computer. A short file finishes quickly; a longer one asks for a little patience while the page shows its progress."
+        },
+        {
+          "title": "Compare original and enhanced",
+          "body": "Play the result and switch to the original at any point. Listening for a few seconds in each version tells you whether the voice still sounds natural."
+        },
+        {
+          "title": "Download the cleaned file",
+          "body": "Save the enhanced version as an MP3 at 320 kbps, ready to publish or drop into your editor."
+        }
+      ]
+    },
+    {
+      "id": "listen-for",
+      "title": "What to listen for",
+      "body": "The gaps in your recording say more about the result than the words do. Check four places before you download.",
+      "items": [
+        {
+          "title": "The pauses",
+          "body": "Between two sentences there should be near silence, not a hiss or a hum."
+        },
+        {
+          "title": "Consonants",
+          "body": "Words ending in s and t should be crisp rather than blurred into the next word."
+        },
+        {
+          "title": "The quiet moments",
+          "body": "When the speaker trails off, the words should still be easy to follow at the same volume."
+        },
+        {
+          "title": "Word endings",
+          "body": "The last syllable of a sentence should stop cleanly, with no lingering slap behind it."
+        }
+      ]
+    },
+    {
+      "id": "on-your-device",
+      "title": "Where your audio is processed",
+      "body": "The enhancement happens inside your own browser. Nothing you add is sent to a server, which matters when a recording holds an unreleased episode or an interview with a source. Details are in the [privacy policy](/privacy/).",
+      "items": [
+        {
+          "title": "Why this is possible",
+          "body": "Speech enhancement networks have become light enough to run without a data centre. [Open speech-enhancement research (DeepFilterNet)](https://github.com/Rikorose/DeepFilterNet) and [a speech-enhancement paper by Jean-Marc Valin](https://arxiv.org/abs/1709.08243) both describe full-band voice cleanup on low-power hardware."
+        },
+        {
+          "title": "What it does not depend on",
+          "body": "Because the work is local, your internet connection does not affect the result, and a slow upload is never the reason a long interview takes time."
+        }
+      ]
+    },
+    {
+      "id": "made-for",
+      "title": "Recordings it is made for",
+      "body": "Any recorded speech can be cleaned. These are the situations where the difference is most obvious.",
+      "items": [
+        {
+          "title": "Podcast episodes",
+          "body": "Solo shows and co-hosted sessions recorded with USB microphones in untreated rooms."
+        },
+        {
+          "title": "Interviews",
+          "body": "Conversations with a guest in a café, a hotel lobby or a car, where the room itself is the problem."
+        },
+        {
+          "title": "Course lessons",
+          "body": "Screen-recorded tutorials in which the voice was captured by a laptop microphone."
+        },
+        {
+          "title": "Voiceover takes",
+          "body": "Narration for videos that needs to sit clearly under music and sound effects."
+        },
+        {
+          "title": "Voice memos",
+          "body": "Dictation and ideas recorded on a phone, later turned into notes or scripts."
+        }
+      ]
+    },
+    {
+      "id": "free-and-paid",
+      "title": "Free use and paid plans",
+      "body": "There is no daily cap on the free tool and no account to open. Yearly plans and the one-time minute pack are on the [pricing page](/pricing/).",
+      "table": {
+        "caption": "What each plan adds",
+        "columns": [
+          "Plan",
+          "Price",
+          "Longest file",
+          "Files per batch",
+          "Export formats"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Free",
+              "$0",
+              "20 minutes",
+              "—",
+              "MP3 320 kbps"
+            ],
+            "status": "working",
+            "recordKey": "tier-free",
+            "observedAt": "2026-12-29"
+          },
+          {
+            "cells": [
+              "Pro",
+              "$9.99 a month",
+              "120 minutes",
+              "3",
+              "MP3 320 kbps, WAV, FLAC"
+            ],
+            "status": "working",
+            "recordKey": "tier-pro",
+            "observedAt": "2026-12-29"
+          },
+          {
+            "cells": [
+              "Studio",
+              "$19.99 a month",
+              "300 minutes",
+              "10",
+              "MP3 320 kbps, WAV, FLAC"
+            ],
+            "status": "working",
+            "recordKey": "tier-studio",
+            "observedAt": "2026-12-29"
+          }
+        ],
+        "lastCheckedAt": "2026-12-29"
+      }
+    },
+    {
+      "id": "record-cleaner",
+      "title": "Record cleaner next time",
+      "body": "Enhancement repairs a recording; it cannot turn a bad take into a perfect one. A few habits at the microphone save most of the work.",
+      "items": [
+        {
+          "title": "Stay a hand's width away",
+          "body": "A consistent distance from the microphone keeps the voice full and the noise floor low."
+        },
+        {
+          "title": "Choose the dullest room",
+          "body": "A bedroom with a carpet, curtains and a filled bookshelf sounds better than a kitchen."
+        },
+        {
+          "title": "Leave headroom on the input level",
+          "body": "Set the gain so the loudest laugh does not hit the top of the meter. Overloaded audio cannot be fully repaired later."
+        },
+        {
+          "title": "Record each guest locally",
+          "body": "A call recorder captures a compressed signal. A local recorder on each side gives enhancement much more to work with."
+        },
+        {
+          "title": "Keep a note of your settings",
+          "body": "The distance, room and gain that worked once are the ones to return to for every episode."
+        }
+      ]
+    },
+    {
+      "id": "about",
+      "title": "About AI Audio Enhancer",
+      "body": "This site is for people who record their own voice and publish it themselves: podcast hosts, course teachers and anyone narrating a video. The tool reads a recorded audio file on your device, separates the speech from the noise around it, evens out the loudness and hands back a cleaned file to preview and download.",
+      "items": [
+        {
+          "title": "What it leaves out on purpose",
+          "body": "It does not clean a microphone during a call, work on songs, separate two speakers or change how a voice sounds. It is a single tool for recorded speech, and it does not transcribe or edit the words."
+        },
+        {
+          "title": "Who runs it",
+          "body": "An independent site run by its owner. It is not affiliated with, endorsed by or sponsored by Adobe, LALAL.AI or any other company whose name appears on these pages."
+        },
+        {
+          "title": "How to reach the site",
+          "body": "If a result sounds wrong or something is missing, write through the form on the [contact page](/contact/) with the file you used and what you expected."
+        }
+      ]
+    },
+    {
+      "id": "start",
+      "title": "Clean your recording now",
+      "body": "Add a recording in the tool above and listen to the cleaned version before you download it."
+    },
+    {
+      "id": "faq",
+      "title": "Questions about the tool",
+      "body": "Short answers to the things people ask before they try it."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does the AI audio enhancer work on a phone?",
+      "answer": "It is built for a laptop or desktop with a current browser such as Chrome, Edge or Firefox. Cleaning a long file asks a lot of a phone's processor, so a full episode is far more comfortable to run on a computer. A short voice memo can work on a recent phone."
+    },
+    {
+      "question": "Can it fix distorted or clipped audio?",
+      "answer": "Not fully. When the input level was too high and the waveform is cut off at the top, the missing information is gone for good. The tool reduces the harshness around it, but the result will not match a take recorded at a lower level."
+    },
+    {
+      "question": "How long does enhancement take?",
+      "answer": "It depends on the length of the file and the speed of your computer, not on your internet connection, because nothing is uploaded. A few minutes of speech are quick. A file near the 20-minute free limit takes longer, and the page shows progress while it works."
+    },
+    {
+      "question": "Can I publish the cleaned file in my podcast or video?",
+      "answer": "Yes. The file you add is yours and the cleaned version is yours to use, including commercially. You are responsible for having permission from every person whose voice is in the recording, such as an interview guest."
+    },
+    {
+      "question": "Does it remove a second voice from a recording?",
+      "answer": "No. The tool is trained to separate one voice from noise such as fans, hum and room echo. It does not tell speakers apart, so a guest on the same track is kept. To clean two voices differently, record them to separate files."
+    },
+    {
+      "question": "Why can a voice sound slightly different after enhancement?",
+      "answer": "Removing noise is a trade-off. Steady noise such as a fan leaves little trace. Gusty, changing noise such as street traffic forces the tool to work harder, and the voice can take on a faint processed edge in those passages."
+    },
+    {
+      "question": "How is this different from Adobe Podcast Enhance?",
+      "answer": "Adobe's free Enhance tool allows up to 1 hour of processing a day, according to [a third-party roundup](https://thereisaitoolforthat.com/best-free-ai-tools-for-podcasters-to-remove-background-noise). AI Audio Enhancer has no daily cap and runs in your browser, but the free tool takes files of up to 20 minutes, so a longer episode fits Adobe's free limit more easily."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://site.example/#tool",
+        "name": "AI Audio Enhancer",
+        "url": "https://site.example/",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Any",
+        "description": "Removes background noise, clears up muffled speech and levels loudness in recorded voice, in the browser.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "@id": "https://site.example/#org",
+          "name": "AI Audio Enhancer",
+          "url": "https://site.example/"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://site.example/#site",
+        "url": "https://site.example/",
+        "name": "AI Audio Enhancer",
+        "publisher": {
+          "@id": "https://site.example/#org"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://site.example/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does the AI audio enhancer work on a phone?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It is built for a laptop or desktop with a current browser such as Chrome, Edge or Firefox. Cleaning a long file asks a lot of a phone's processor, so a full episode is far more comfortable to run on a computer. A short voice memo can work on a recent phone."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can it fix distorted or clipped audio?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Not fully. When the input level was too high and the waveform is cut off at the top, the missing information is gone for good. The tool reduces the harshness around it, but the result will not match a take recorded at a lower level."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How long does enhancement take?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It depends on the length of the file and the speed of your computer, not on your internet connection, because nothing is uploaded. A few minutes of speech are quick. A file near the 20-minute free limit takes longer, and the page shows progress while it works."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I publish the cleaned file in my podcast or video?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. The file you add is yours and the cleaned version is yours to use, including commercially. You are responsible for having permission from every person whose voice is in the recording, such as an interview guest."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does it remove a second voice from a recording?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The tool is trained to separate one voice from noise such as fans, hum and room echo. It does not tell speakers apart, so a guest on the same track is kept. To clean two voices differently, record them to separate files."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why can a voice sound slightly different after enhancement?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Removing noise is a trade-off. Steady noise such as a fan leaves little trace. Gusty, changing noise such as street traffic forces the tool to work harder, and the voice can take on a faint processed edge in those passages."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How is this different from Adobe Podcast Enhance?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Adobe's free Enhance tool allows up to 1 hour of processing a day, according to a third-party roundup. AI Audio Enhancer has no daily cap and runs in your browser, but the free tool takes files of up to 20 minutes, so a longer episode fits Adobe's free limit more easily."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

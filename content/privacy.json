@@ -1,0 +1,52 @@
+{
+  "title": "AI Audio Enhancer: Privacy Policy",
+  "description": "What AI Audio Enhancer keeps: your recordings stay on your device, and the site holds only your account email, purchase records and messages you send.",
+  "h1": "Privacy policy",
+  "heroText": "AI Audio Enhancer is an independent site run by its owner. This policy says what the site keeps about you when you use the [tool](/), sign in, pay or write.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "recordings",
+      "title": "Your recordings",
+      "body": "Cleaning happens on your device: the file you drop in is read there and the cleaned file is saved from there. The free tool does not upload it, and no copy of it is kept."
+    },
+    {
+      "id": "account-data",
+      "title": "What the site keeps",
+      "body": "A few records exist only because you chose to create them.",
+      "items": [
+        {
+          "title": "Account",
+          "body": "When you sign in with Google, the site stores your email address and name to identify the account and attach a plan to it."
+        },
+        {
+          "title": "Purchases",
+          "body": "Payment is handled by Stripe. The site stores which plan you bought and when it renews or ends, never your card details."
+        },
+        {
+          "title": "Messages",
+          "body": "What you send through the [contact form](/contact/) is kept in the site's own storage so the question can be answered."
+        }
+      ]
+    },
+    {
+      "id": "cookies",
+      "title": "Cookies",
+      "body": "The site sets only a sign-in cookie that keeps you logged in. There are no advertising or tracking cookies; the [cookie policy](/cookies/) names it."
+    },
+    {
+      "id": "your-rights",
+      "title": "Your rights",
+      "body": "Ask through the [contact form](/contact/) to see, correct or delete what is held about you. An account, its plan record and its messages are deleted on request, and a refund already owed is paid first. Records of a payment are kept as long as the law requires."
+    },
+    {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage"
+  }
+}

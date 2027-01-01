@@ -1,0 +1,13 @@
+{
+  "available": [
+    "/images/home-podcaster.jpg",
+    "/images/vision-manifest.json",
+    "/images/entities/tier-free.svg",
+    "/images/entities/tier-pro.svg",
+    "/images/entities/tier-studio.svg",
+    "/images/entities/pro.svg",
+    "/images/entities/studio.svg",
+    "/images/entities/pack.svg"
+  ],
+  "missing": []
+}
