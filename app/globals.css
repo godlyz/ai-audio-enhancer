@@ -291,33 +291,35 @@ a.ss-button {
 }
 
 .ae-drop {
-  border: 2px dashed var(--accent);
-  border-radius: var(--radius-control);
-  background: var(--surface);
-  min-block-size: 12rem;
+  border: 0;
+  background: none;
+  min-block-size: 0;
   display: flex;
   flex-direction: column;
   align-items: stretch;
   gap: 12px;
-  padding: 16px;
+  padding: 0;
   flex-grow: 1;
 }
 
 .ae-drop[data-over] {
   background: var(--accent-soft);
-  border-style: solid;
+  border-radius: var(--radius-control);
 }
 
+/* The drop target is its own control: a dashed upload box the visitor can click. */
 .ae-drop-open {
-  background: none;
-  border: none;
+  background: var(--surface);
+  border: 2px dashed var(--accent);
+  border-radius: var(--radius-control);
   color: var(--text);
   font: inherit;
   text-align: start;
   display: grid;
   justify-items: start;
   gap: 6px;
-  padding: 4px;
+  padding: 24px 16px;
+  min-block-size: 12rem;
   cursor: pointer;
   flex-grow: 1;
   align-content: center;
@@ -800,7 +802,7 @@ a.ss-button {
     padding: var(--space-m, 20px);
   }
 
-  .ae-drop {
+  .ae-drop-open {
     min-block-size: 9rem;
   }
 }
@@ -904,6 +906,13 @@ a.ss-button {
     --radius-control: 12px;
     --font-sans: "Public Sans", "Helvetica Neue", Arial, sans-serif;
     --font-display: "Bitter", Georgia, "Times New Roman", serif;
+
+    /* Tighter rhythm than the recipe default (frame.css layers its tokens, so
+       these unlayered values win): the home read ~7.4 screens at 1440px and a
+       home should read in about 5. */
+    --space-m-l: clamp(1.25rem, 1rem + 1vw, 1.75rem);
+    --space-l-xl: clamp(1.5rem, 1.25rem + 1vw, 2rem);
+    --space-xl-2xl: clamp(1.75rem, 1.35rem + 1.6vw, 2.5rem);
 }
 
 /* Featured plan: light card, the page's own ink; the download's hover deepens its fill. */
@@ -919,4 +928,10 @@ a.ss-button {
 /* Plan body links stay inline words, never full-width flex rows. */
 .ae-pricing .ss-plan :is(p, li) a, .ae-pricing .ss-plan-features a, .ae-pricing .ss-plan-body a {
   display: inline; inline-size: auto; min-inline-size: 0; block-size: auto; padding: 0; flex: 0 1 auto;
+}
+
+/* Four plan cards across squeezed each card's copy to ~17 characters a line at
+   1440px: two across keeps the same plans on a readable measure. */
+@container ss-four-plans (min-width: 70rem) {
+  .ss-plans { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
