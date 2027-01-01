@@ -19,7 +19,7 @@ export default function HomePage() {
         <HeroTool id="tool" title={home.h1} lead={home.heroText}>
           <EnhanceTool t={t} />
         </HeroTool>
-        <CopySections sections={SECTIONS} faq={home.faq} cards={["what-it-fixes", "made-for"]} />
+        <CopySections sections={SECTIONS} faq={home.faq} cards={["what-it-fixes", "made-for"]} duos={[["how-to", "listen-for"], ["on-your-device", "made-for"], ["free-and-paid", "record-cleaner"], ["about", "faq"]]} />
         {CLOSING ? <ToolClosing id={CLOSING.id} title={CLOSING.title} line={CLOSING.body} label={t.backToTop} /> : null}
       </main>
       <SiteFooter />
