@@ -17,6 +17,7 @@ _(none yet)_
 _(none yet)_
 
 ## Open issues
+- 2026-12-30 · 本站质检车道在打开预览之前就因运行端临时浏览器通道连不上（公网名解析不出来）而停，自动恢复已耗尽。resume_lane 和 /runs 重试都被拒（qa_verdict_deferred：平台在处理，勿重启、勿再排跟进）。平台问题记录 SS-822E1DF1F36E 已存在，勿重复上报。预览本身可正常访问（首页 200，标题与内容为待发布版本）。 — why: 避免下次再走一遍会被拒的续跑/重试，也避免重复上报同一平台问题。 (from dijiang:turn_a9ef2d756aaa4803929f)
 - 2026-12-29 · 设计阶段（2026-12-29）Cloudflare 浏览器时长用尽，首页首屏未能渲染，只过了 check_design 与静态检查；建站后请先按设计文档对照首屏截图。 — why: owner_browser_unavailable 让 render_draft 无法运行，首屏构图没有经过视觉核对。 (from run_86811718-9ae-design)
 
 ## Lessons

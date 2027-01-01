@@ -227,6 +227,23 @@ a.ss-button:active {
   cursor: not-allowed;
 }
 
+/* Not-ready primary: the button itself stays opaque so its ink keeps contrast on
+   the pale ground it paints (the faded whole-button look made white-on-pale
+   unreadable). Dark ink from the same surface that paints the ground. */
+.ss-action button.ss-primary[aria-disabled="true"],
+.ss-action button.ss-primary:disabled {
+  opacity: 1;
+  color: var(--text);
+  background: color-mix(in srgb, var(--accent) 45%, var(--background));
+  border-color: transparent;
+}
+
+.ss-action button.ss-primary[aria-disabled="true"]:hover,
+.ss-action button.ss-primary:disabled:hover {
+  background: color-mix(in srgb, var(--accent) 45%, var(--background));
+  color: var(--text);
+}
+
 a.ss-button {
   display: inline-flex;
   align-items: center;

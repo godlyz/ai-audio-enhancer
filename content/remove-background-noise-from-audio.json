@@ -1,0 +1,142 @@
+{
+  "title": "Remove Background Noise from Audio Online Free",
+  "description": "Remove steady noise like fans, hum and AC from voice recordings in your browser. No upload, no sign-up, and a before/after listen before you download.",
+  "h1": "Remove Background Noise from Audio Online Free",
+  "heroText": "Ai Audio Enhancer cleans recorded speech — podcast episodes, interview tapes, voiceover takes — and the tool on this page is preset for one job: it lowers the steady noise recorded into the room, the fan hum, air conditioning or computer whine that sits under a voice, so the voice stands in front of a quiet floor. To remove background noise from audio you have already recorded, drop an MP3 or WAV into the tool below, run the single cleaning pass, hear the before and after with the A/B switch, and download the result. It handles steady noise well. Intermittent sounds — a door slam, a dog barking, a dropped pen — are harder, because they are events, not a constant floor the tool can learn and subtract.",
+  "ctas": [
+    {
+      "label": "See what the paid plans add",
+      "href": "/pricing/"
+    },
+    {
+      "label": "Home tool for any recording",
+      "href": "/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-it-handles",
+      "title": "What it cleans well — and what it leaves",
+      "body": "What counts as background noise here is the steady kind: the constant floor a room and its equipment lay under a recording. A laptop fan that runs for the whole take. Air conditioning or a fridge humming in the next room. The whine of a computer or a microphone's electronics. Room tone that never changes from start to finish. If that describes your recording, the tool on this page was built for it: it learns the steady floor and lowers it across the whole file, so the voice stands in front and the space around it goes quiet.\n\nWhat it leaves: sounds that happen once or irregularly. A door slam, a bark, a chair scrape, a cough are events, not a floor — there is no steady profile to learn, so the tool cannot pull them out the way an editor cutting them by hand would. Heavy echo and reverberation are a separate problem too, not steady noise. If your recording's real problem is one loud interruption, treat this pass as the step that cleans the bed, and cut the one-off sounds in your editor afterwards."
+    },
+    {
+      "id": "how-to",
+      "title": "How to clean a voice recording in the browser",
+      "body": "The whole job is one pass. There are no settings to learn: the tool at the top of this page is already preset for removing background noise from audio, and it makes the decisions about how much of the floor to lower itself. Here is the complete flow, from a noisy file to a cleaned one.",
+      "items": [
+        {
+          "title": "Drop your file into the tool",
+          "body": "Scroll to the tool at the top of this page and drop in an MP3 or a WAV — or click it to pick a file from your device. Any recorded speech works: a podcast episode, an interview recording, a voice memo, a voiceover take. The tool reads the file directly in the page and is ready to start immediately."
+        },
+        {
+          "title": "Let the single pass run",
+          "body": "Cleaning starts as soon as the file is in. The tool works through the recording in one pass — there is no noise slider to set and no profile to draw by hand — and shows a progress state while it works. How long the pass takes depends on the length of the file and the speed of your machine."
+        },
+        {
+          "title": "Compare before and after",
+          "body": "When the pass finishes, use the A/B switch to hear the original and the cleaned file at the same spot in the recording, so you judge the real difference rather than imagine one. The next section explains exactly how to run that check and what to listen for."
+        },
+        {
+          "title": "Download the cleaned file",
+          "body": "When the check sounds right, download the result. It is a finished audio file you can drop straight into your editor or publish as it is. If the result is not what you hoped — say, the voice sounds duller than you expected — drop the original in again; the pass repeats as many times as you like with nothing extra to do."
+        }
+      ]
+    },
+    {
+      "id": "worked-example",
+      "title": "A worked example: voice memo over laptop fan hum",
+      "body": "The example below shows the kind of input, result and check this page's job produces. Replace it with your own file — the tool above runs the same pass on whatever you drop in.",
+      "items": [
+        {
+          "title": "Input: a voice memo with two steady noise sources",
+          "body": "A voice memo recorded on a laptop in a small room. The laptop's fan runs for the entire take, and the room's air conditioner hums underneath at a constant level. The voice is clear enough to follow, but the bed of noise makes it tiring to listen to, and it hisses audibly in every pause between sentences."
+        },
+        {
+          "title": "The pass and its result",
+          "body": "The tool learns the fan and air-conditioner floor from the recording and lowers it. In the cleaned file, the pauses between sentences go quiet instead of hissing, and the voice reads as closer and more present. The words themselves are untouched — the pass lowers the floor under the voice, it does not edit the voice. This is what it means to remove background noise from audio with a learned profile rather than a filter you set by ear."
+        },
+        {
+          "title": "The check: how the output was verified",
+          "body": "The verification uses the A/B switch. Play three seconds of a pause in the original, flip to the cleaned file at the same position, and hear the hiss drop away. Then flip during a spoken sentence and confirm the voice itself still sounds natural. Listening in the gaps — the pauses, the breaths, the ends of words — is the fastest way to hear what changed, because the gaps are where the noise lives alone."
+        },
+        {
+          "title": "Limitations and troubleshooting",
+          "body": "If the voice sounds slightly metallic or underwater after the pass, the noise floor in the original was very loud: the tool had to work hard, and some of the floor's colour bleeds into the result. A quieter original always cleans more cleanly. If steady noise is still audible after the pass, check that it is truly constant — a fan that speeds up and slows down is harder to learn than one that never changes. Intermittent sounds such as door slams survive the pass by design; cut those in an editor."
+        }
+      ]
+    },
+    {
+      "id": "before-after",
+      "title": "Check the result before you download",
+      "body": "Before anything is downloaded, the tool gives a one-click A/B switch: it plays the original and the cleaned file at the same playback position, so one press swaps between them without losing your place. That matters because hearing adapts within seconds — listen to the cleaned file alone for half a minute and whatever noise remains starts to sound normal. Flip back and forth instead, and the difference is obvious every time.\n\nThe home page's 'What to listen for' guidance applies here too: listen in the gaps. Play a pause between sentences and flip the switch — the noise floor stands alone there, so the change is loudest. Then flip during a word and check the voice has not lost its natural edge. A good result to remove background noise from audio this way has quiet gaps and a voice that still sounds like the room it was recorded in, only quieter around it."
+    },
+    {
+      "id": "privacy-and-cost",
+      "title": "Privacy and cost",
+      "body": "Processing happens in your browser, on your device. The file is never uploaded, no account or email is asked for, and the free tier has no queue — the pass starts the moment your file is in. What the paid plans on the [pricing page](/pricing/) add is room: longer files, larger files, several files in one batch and lossless export formats. Everything on this page — the pass, the A/B check, the download of the cleaned file — costs nothing and runs the same without an account."
+    },
+    {
+      "id": "why-not-a-gate",
+      "title": "Why a noise gate is the wrong tool for steady noise",
+      "body": "A noise gate is the tool most editors reach for first, and it is the wrong shape for this problem. A gate listens to the level of the audio and mutes everything below a threshold you set: when the voice is loud, it passes; in the gaps, it closes. That works for one-off noise in an otherwise silent room. Steady bed noise is different — the fan hums at the same level under the voice as between the words — so the gate faces an impossible choice.\n\nSet the gate above the noise floor and it chops the voice: the quiet ends of words, the soft consonants and the breaths all fall below the threshold and cut out, leaving speech that clicks in and out like a bad phone line. Set it below the floor and the gate does nothing: the hum passes through untouched, both under the words and in the gaps. On most home recordings there is almost no threshold that sits between a fan's hum and a voice's quietest moments, because the two overlap.\n\nReduction that learns a noise profile works differently. Instead of asking how loud this moment is, it asks what the noise itself sounds like. The steady floor — the fan, the air conditioning, the computer whine — has a consistent character across the whole file: the same frequencies at the same levels from start to finish. The tool builds a profile of that character and subtracts it from everything, voice and gaps alike. The words keep their full shape, because the reduction removes the part of the sound that matches the learned floor, not the part that is merely quiet. The gaps go quiet because the noise filling them is being subtracted, not because a gate slammed shut over them. That learned-profile approach is how the tool removes background noise from audio in one pass without a threshold slider — and the gate's two failure modes, chopped words and surviving hum, never enter the picture."
+    },
+    {
+      "id": "qa-checks",
+      "title": "Reproducible checks for build and QA",
+      "body": "The checks below are what a build or QA run verifies on this page. Each is reproducible with a plain speech sample recorded over steady fan noise.",
+      "items": [
+        {
+          "title": "File drop accepts MP3 and WAV",
+          "body": "Drop an MP3 or a WAV of speech into the tool. Both formats load and start the pass. A file that is not audio is refused with a clear message rather than a failed pass."
+        },
+        {
+          "title": "Processing completes on-device with a progress state",
+          "body": "The pass runs on the device and shows a visible progress state while it works. The page stays responsive throughout, and the progress reaches complete on a normal speech file without an error."
+        },
+        {
+          "title": "The A/B switch keeps the playback position",
+          "body": "Play several seconds into the file, flip the A/B switch, and confirm the cleaned version resumes at the same playback position — not at the start. Flip back and confirm the original does the same."
+        },
+        {
+          "title": "Download returns an MP3 at 320 kbps",
+          "body": "Download the cleaned file and confirm the result is an MP3 at 320 kbps that plays in a standard player and matches the length of the original."
+        },
+        {
+          "title": "A fan-noise sample shows audible reduction",
+          "body": "Run a speech sample recorded over a steady fan. In the A/B check, the steady noise is audibly reduced in the gaps between words, and the voice stays natural during sentences. To remove background noise from audio is the page's job, and this sample is the pass/fail line for it."
+        }
+      ]
+    },
+    {
+      "id": "clean-yours",
+      "title": "Clean your recording now",
+      "body": "That is the whole job: drop the file, let the single pass learn the noise floor, check the result with the A/B switch, download. The tool at the top of this page is preset for steady noise, so if a fan, an air conditioner or a computer hum sits under your voice, you can remove background noise from audio right here — scroll up, drop your file in, and hear the difference before you download a thing."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does it work in a phone browser?",
+      "answer": "Yes, in mainstream mobile browsers. A long recording simply takes longer on a phone than on a laptop; the drop, the pass, the A/B check and the download all work the same way."
+    },
+    {
+      "question": "Can I clean music with it?",
+      "answer": "It is built for recorded speech — podcast episodes, interviews, voiceover. Music is not its job: the learned noise profile assumes a steady floor under a voice, and applied to a piece of music it can dull the instruments as readily as it cleans the room. Use a tool made for music production instead."
+    },
+    {
+      "question": "Does it remove echo or reverb?",
+      "answer": "No. Echo and reverberation are the room's sound bouncing back, not a steady floor, so they are a different problem from fan or air-conditioning noise. The pass may make a reverberant recording somewhat cleaner overall, but removing reverb properly needs a different kind of processing."
+    },
+    {
+      "question": "Can I clean several files at once?",
+      "answer": "The tool on this page handles one recording at a time. The Studio plan adds batches — several files in one go — along with longer files and lossless formats; the [pricing page](/pricing/) sets out which plan carries which limits."
+    },
+    {
+      "question": "Will the pass change the sound of my voice?",
+      "answer": "The pass lowers the noise floor under the voice; it does not replace or synthesise the voice. On a recording with a very loud noise floor, lowering it can leave slight artifacts — a metallic or underwater edge on the voice — which the A/B check will reveal before you download. A cleaner original always gives a cleaner result."
+    },
+    {
+      "question": "What happens if my file is longer than the free tool accepts?",
+      "answer": "The tool refuses a file that is beyond its length or size limits rather than producing a poor result, and the paid plans raise those limits — the [pricing page](/pricing/) lists them for each plan."
+    }
+  ]
+}

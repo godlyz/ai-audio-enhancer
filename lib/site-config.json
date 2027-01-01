@@ -6,674 +6,336 @@
   "language": "en",
   "locales": [],
   "routes": [
-  {
-    "path": "/",
-    "contentKey": "home",
-    "title": "AI Audio Enhancer: Clean Voice Recordings in Your Browser",
-    "description": "Remove background noise, fix muffled speech and level loudness in your voice recordings. Free AI audio enhancer, no sign-up, processed in your browser.",
-    "index": true,
-    "canonical": "/",
-    "navLabel": "AI Audio Enhancer",
-    "role": "home",
-    "routeArchetype": "home_tool",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/",
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": "7f4095c5c10b86e5a1ba1566a0e016348f89b780bf915fd15a7a0601205ea3d0",
-    "requiredStates": [
-      "empty",
-      "selected_or_uploaded",
-      "processing",
-      "success",
-      "validation_error",
-      "runtime_error",
-      "reset"
-    ],
-    "requiredActions": [
-      "select_or_upload",
-      "preview_source",
-      "start_or_confirm_processing",
-      "preview_result",
-      "download",
-      "replace_or_reset"
-    ],
-    "copyContractRef": "copy:6a3e2b4879c9f07e811d2f67e64168607d31a648b2ce5a57b753de62048cf654",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-29"
-  },
-  {
-    "path": "/pricing/",
-    "contentKey": "pricing",
-    "title": "AI Audio Enhancer Pricing: Free Tool, Pro and Studio Plans",
-    "description": "AI Audio Enhancer pricing: the browser tool is free. Pro and Studio plans add longer files, bigger batches and lossless exports for podcasts, interviews and voiceover. Cancel anytime.",
-    "index": true,
-    "canonical": "/pricing/",
-    "navLabel": "Pricing",
-    "role": "pricing",
-    "routeArchetype": "pricing",
-    "indexPolicy": "index",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/pricing/",
-    "coverageMode": "direct_screen",
-    "representativeScreenId": null,
-    "designIrHash": "5cbe4b456a82f8e6d8d67d46697d02c08f9279477e0816e229aaaf12cad4911b",
-    "requiredStates": [
-      "plans_ready",
-      "checkout_unavailable_or_removed"
-    ],
-    "requiredActions": [
-      "inspect_plan_limits",
-      "select_plan_or_contact"
-    ],
-    "copyContractRef": "copy:617ad7b8d34ab2702aaad7022c4a2c183d6994882f7163bd19528dd25d2efcd9",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-29"
-  },
-  {
-    "path": "/contact/",
-    "contentKey": "contact",
-    "title": "AI Audio Enhancer: Contact",
-    "description": "Write to AI Audio Enhancer about a result that looks wrong, a missing feature, a plan or billing question, or a privacy request, and what to include so it can be acted on.",
-    "index": false,
-    "canonical": "/contact/",
-    "navLabel": "AI Audio Enhancer: Contact",
-    "routeArchetype": "article_guide",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/contact/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "0546bcf021a81b8ab8f6a8e8b3bd92144d9e066e742f5e22a395ba444dd9156c",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_context",
-      "follow_contextual_cta"
-    ],
-    "copyContractRef": "copy:6e1b12e7bb26b6fd0cc0df65a651a066e70c1604e2578d226c37a9ec44b855dd",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-29"
-  },
-  {
-    "path": "/privacy/",
-    "contentKey": "privacy",
-    "title": "AI Audio Enhancer: Privacy Policy",
-    "description": "What AI Audio Enhancer keeps: your recordings stay on your device, and the site holds only your account email, purchase records and messages you send.",
-    "index": false,
-    "canonical": "/privacy/",
-    "navLabel": "AI Audio Enhancer: Privacy Policy",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/privacy/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "8beec50a55360d24d869ccce5d0f62db2da4b99fd2a1a6df70095e3fad195b2c",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:a05a4fc85e458837d4000a04958eee48ed4f4f9ae7b0c1ad8c49a00ed013f743",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-29"
-  },
-  {
-    "path": "/terms/",
-    "contentKey": "terms",
-    "title": "AI Audio Enhancer: Terms of Service",
-    "description": "The terms for using AI Audio Enhancer: what the tool does, how plans renew and end, what you may load, and the site's independent status.",
-    "index": false,
-    "canonical": "/terms/",
-    "navLabel": "AI Audio Enhancer: Terms of Service",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/terms/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "b8fd7d5ac2688ecc8b772019d958dcf0ef40dba3e5bddddf96b90d8f6f0657d2",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:1f5a83458980f9a555b31e290ae7b50dad945d4bb8477338fe57dc1229d480ef",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-29"
-  },
-  {
-    "path": "/cookies/",
-    "contentKey": "cookies",
-    "title": "AI Audio Enhancer: Cookie Policy",
-    "description": "AI Audio Enhancer sets one cookie: the sign-in cookie that keeps you logged in. No advertising or tracking cookies are used.",
-    "index": false,
-    "canonical": "/cookies/",
-    "navLabel": "AI Audio Enhancer: Cookie Policy",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/cookies/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "5a0227b2d8488f2b41dae87ebbe50afc6ac2e8eb8d5e648d7d9038e341a69d25",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:af167b88472f9d4d53716572d5d88830fa029c8e4816c09f1558cdef90d698fb",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-29"
-  },
-  {
-    "path": "/refund/",
-    "contentKey": "refund",
-    "title": "AI Audio Enhancer: Refund Policy",
-    "description": "How refunds work at AI Audio Enhancer: unused plan minutes and failed files are refunded, how to ask, and what happens to a cancelled plan.",
-    "index": false,
-    "canonical": "/refund/",
-    "navLabel": "AI Audio Enhancer: Refund Policy",
-    "routeArchetype": "legal",
-    "indexPolicy": "noindex",
-    "publicExposure": true,
-    "routeCompositionRequired": true,
-    "compositionIdOrTemplateFamily": "route:/refund/",
-    "coverageMode": "inherited_template",
-    "representativeScreenId": null,
-    "designIrHash": "1f8662751d6765ace38a1580e4c9e50813a6c1be29b7b779a66e9449f54c26bf",
-    "requiredStates": [
-      "ready"
-    ],
-    "requiredActions": [
-      "navigate_document",
-      "return_to_product"
-    ],
-    "copyContractRef": "copy:b2691abc9627fdb6b7c3be685ac83c16530c22c986396765dde0d545b6412b2e",
-    "verdict": "not_applicable",
-    "lastModified": "2026-12-29"
-  }
-],
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "AI Audio Enhancer: Clean Voice Recordings in Your Browser",
+      "description": "Remove background noise, fix muffled speech and level loudness in your voice recordings. Free AI audio enhancer, no sign-up, processed in your browser.",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "AI Audio Enhancer",
+      "role": "home",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "7f4095c5c10b86e5a1ba1566a0e016348f89b780bf915fd15a7a0601205ea3d0",
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:6a3e2b4879c9f07e811d2f67e64168607d31a648b2ce5a57b753de62048cf654",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/pricing/",
+      "contentKey": "pricing",
+      "title": "AI Audio Enhancer Pricing: Free Tool, Pro and Studio Plans",
+      "description": "AI Audio Enhancer pricing: the browser tool is free. Pro and Studio plans add longer files, bigger batches and lossless exports for podcasts, interviews and voiceover. Cancel anytime.",
+      "index": true,
+      "canonical": "/pricing/",
+      "navLabel": "Pricing",
+      "role": "pricing",
+      "routeArchetype": "pricing",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/pricing/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "5cbe4b456a82f8e6d8d67d46697d02c08f9279477e0816e229aaaf12cad4911b",
+      "requiredStates": [
+        "plans_ready",
+        "checkout_unavailable_or_removed"
+      ],
+      "requiredActions": [
+        "inspect_plan_limits",
+        "select_plan_or_contact"
+      ],
+      "copyContractRef": "copy:617ad7b8d34ab2702aaad7022c4a2c183d6994882f7163bd19528dd25d2efcd9",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "AI Audio Enhancer: Contact",
+      "description": "Write to AI Audio Enhancer about a result that looks wrong, a missing feature, a plan or billing question, or a privacy request, and what to include so it can be acted on.",
+      "index": false,
+      "canonical": "/contact/",
+      "navLabel": "AI Audio Enhancer: Contact",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/contact/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "0546bcf021a81b8ab8f6a8e8b3bd92144d9e066e742f5e22a395ba444dd9156c",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:6e1b12e7bb26b6fd0cc0df65a651a066e70c1604e2578d226c37a9ec44b855dd",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "AI Audio Enhancer: Privacy Policy",
+      "description": "What AI Audio Enhancer keeps: your recordings stay on your device, and the site holds only your account email, purchase records and messages you send.",
+      "index": false,
+      "canonical": "/privacy/",
+      "navLabel": "AI Audio Enhancer: Privacy Policy",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/privacy/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "8beec50a55360d24d869ccce5d0f62db2da4b99fd2a1a6df70095e3fad195b2c",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:a05a4fc85e458837d4000a04958eee48ed4f4f9ae7b0c1ad8c49a00ed013f743",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "AI Audio Enhancer: Terms of Service",
+      "description": "The terms for using AI Audio Enhancer: what the tool does, how plans renew and end, what you may load, and the site's independent status.",
+      "index": false,
+      "canonical": "/terms/",
+      "navLabel": "AI Audio Enhancer: Terms of Service",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/terms/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "b8fd7d5ac2688ecc8b772019d958dcf0ef40dba3e5bddddf96b90d8f6f0657d2",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:1f5a83458980f9a555b31e290ae7b50dad945d4bb8477338fe57dc1229d480ef",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/cookies/",
+      "contentKey": "cookies",
+      "title": "AI Audio Enhancer: Cookie Policy",
+      "description": "AI Audio Enhancer sets one cookie: the sign-in cookie that keeps you logged in. No advertising or tracking cookies are used.",
+      "index": false,
+      "canonical": "/cookies/",
+      "navLabel": "AI Audio Enhancer: Cookie Policy",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/cookies/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "5a0227b2d8488f2b41dae87ebbe50afc6ac2e8eb8d5e648d7d9038e341a69d25",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:af167b88472f9d4d53716572d5d88830fa029c8e4816c09f1558cdef90d698fb",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/refund/",
+      "contentKey": "refund",
+      "title": "AI Audio Enhancer: Refund Policy",
+      "description": "How refunds work at AI Audio Enhancer: unused plan minutes and failed files are refunded, how to ask, and what happens to a cancelled plan.",
+      "index": false,
+      "canonical": "/refund/",
+      "navLabel": "AI Audio Enhancer: Refund Policy",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/refund/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "1f8662751d6765ace38a1580e4c9e50813a6c1be29b7b779a66e9449f54c26bf",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:b2691abc9627fdb6b7c3be685ac83c16530c22c986396765dde0d545b6412b2e",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/remove-background-noise-from-audio/",
+      "contentKey": "remove-background-noise-from-audio",
+      "role": "tool_variant",
+      "title": "Remove Background Noise from Audio Online Free",
+      "description": "Remove steady noise like fans, hum and AC from voice recordings in your browser. No upload, no sign-up, and a before/after listen before you download.",
+      "index": true,
+      "navLabel": "Noise removal",
+      "lastModified": "2027-01-01",
+      "canonical": "/remove-background-noise-from-audio/"
+    }
+  ],
   "nav": [
-  {
-    "label": "Enhancer",
-    "href": "/"
-  },
-  {
-    "label": "Pricing",
-    "href": "/pricing/"
-  }
-],
+    {
+      "label": "Enhancer",
+      "href": "/"
+    },
+    {
+      "label": "Pricing",
+      "href": "/pricing/"
+    },
+    {
+      "label": "Noise removal",
+      "href": "/remove-background-noise-from-audio/"
+    }
+  ],
+  "footerGroups": [
+    {
+      "title": "Tools",
+      "links": [
+        {
+          "label": "Audio enhancer",
+          "href": "/"
+        },
+        {
+          "label": "Noise removal",
+          "href": "/remove-background-noise-from-audio/"
+        }
+      ]
+    }
+  ],
   "navGroups": [],
   "navMore": [],
   "design": {
-  "background": "#0c4a47",
-  "surface": "#125955",
-  "text": "#f3f6f5",
-  "accent": "#f0b441",
-  "font": "system-ui, sans-serif"
-},
-  "visual": {
-  "layoutArchetype": "A felt field with one light workbench: the tool is the page'",
-  "navigationModel": "Header: mark and wordmark left, Pricing and Contact grouped",
-  "heroComposition": "One compact title line, then the tool card filling the width",
-  "radiusFamily": "14px on cards and the tool, 10px on controls, nested corners",
-  "buttonGeometry": "Flat fill, 10px radius, 48px high; one filled amber primary",
-  "surfaceTreatment": "A surface is its fill, one tone step from the ground; no bor",
-  "backgroundTexture": "None: the felt field is flat colour",
-  "dataDisplay": "Figures tabular, units inline; plan limits in one table; wav",
-  "iconLanguage": "No icons on cards; only the play triangle and pause bars in",
-  "sectionSequence": [
-    "title-line",
-    "tool",
-    "short-answer",
-    "what-it-fixes",
-    "how-to",
-    "what-to-listen-for",
-    "where-it-is-processed",
-    "made-for",
-    "free-and-paid",
-    "record-cleaner",
-    "about",
-    "back-to-the-tool"
-  ],
-  "density": "comfortable",
-  "motion": "subtle",
-  "motionMotifs": [
-    "waveform enters with an 8px rise",
-    "progress bar fills",
-    "primary presses to 0.98"
-  ],
-  "typeScale": 1.3,
-  "headingWeight": 600,
-  "headingCase": "none",
-  "contentMeasure": 80,
-  "maxWidth": 1200,
-  "colors": {
     "background": "#0c4a47",
     "surface": "#125955",
     "text": "#f3f6f5",
     "accent": "#f0b441",
-    "secondary": "#9fd8cf",
-    "gradient": {
-      "angle": 180,
-      "from": "#275746",
-      "to": "#506a45"
+    "font": "system-ui, sans-serif"
+  },
+  "visual": {
+    "layoutArchetype": "A felt field with one light workbench: the tool is the page'",
+    "navigationModel": "Header: mark and wordmark left, Pricing and Contact grouped",
+    "heroComposition": "One compact title line, then the tool card filling the width",
+    "radiusFamily": "14px on cards and the tool, 10px on controls, nested corners",
+    "buttonGeometry": "Flat fill, 10px radius, 48px high; one filled amber primary",
+    "surfaceTreatment": "A surface is its fill, one tone step from the ground; no bor",
+    "backgroundTexture": "None: the felt field is flat colour",
+    "dataDisplay": "Figures tabular, units inline; plan limits in one table; wav",
+    "iconLanguage": "No icons on cards; only the play triangle and pause bars in",
+    "sectionSequence": [
+      "title-line",
+      "tool",
+      "short-answer",
+      "what-it-fixes",
+      "how-to",
+      "what-to-listen-for",
+      "where-it-is-processed",
+      "made-for",
+      "free-and-paid",
+      "record-cleaner",
+      "about",
+      "back-to-the-tool"
+    ],
+    "density": "comfortable",
+    "motion": "subtle",
+    "motionMotifs": [
+      "waveform enters with an 8px rise",
+      "progress bar fills",
+      "primary presses to 0.98"
+    ],
+    "typeScale": 1.3,
+    "headingWeight": 600,
+    "headingCase": "none",
+    "contentMeasure": 80,
+    "maxWidth": 1200,
+    "colors": {
+      "background": "#0c4a47",
+      "surface": "#125955",
+      "text": "#f3f6f5",
+      "accent": "#f0b441",
+      "secondary": "#9fd8cf",
+      "gradient": {
+        "angle": 180,
+        "from": "#275746",
+        "to": "#506a45"
+      },
+      "font": "'Public Sans', 'Helvetica Neue', Arial, sans-serif",
+      "headingFont": "'Bitter', Georgia, serif"
     },
-    "font": "'Public Sans', 'Helvetica Neue', Arial, sans-serif",
-    "headingFont": "'Bitter', Georgia, serif"
-  },
-  "variantDefaults": {
-    "hero": "one line at title size, light ink on the field, never centre",
-    "cards": "quiet surface fill, no icon, no border, title and one paragr"
-  },
-  "aestheticDirection": "felt-green workbench with flat-pause waveforms",
-  "customDialect": {
-    "space": {
-      "related": 1,
-      "group": 1.1,
-      "section": 1.2
+    "variantDefaults": {
+      "hero": "one line at title size, light ink on the field, never centre",
+      "cards": "quiet surface fill, no icon, no border, title and one paragr"
     },
-    "displayFloorBoost": 1,
-    "textureOpacity": 0,
-    "motion": {
-      "duration": 0.5,
-      "distance": 1,
-      "ease": "cubic-bezier(0.3,0,0.2,1)"
-    }
-  },
-  "firstScreenBrief": "",
-  "brandVoice": {
-    "headline": "The pauses should be silent.",
-    "lede": "Drop in a recording, hear the original against the cleaned file, and download it without uploading anything."
-  },
-  "signatureObject": "",
-  "subjectInventory": []
-},
-  "composition": {
-  "root": {
-    "type": "shell",
-    "children": [
-      {
-        "type": "nav"
+    "aestheticDirection": "felt-green workbench with flat-pause waveforms",
+    "customDialect": {
+      "space": {
+        "related": 1,
+        "group": 1.1,
+        "section": 1.2
       },
-      {
-        "type": "hero",
-        "variant": "one compact title line above the tool, text-title size, ligh",
-        "emphasis": "lead"
-      },
-      {
-        "type": "tool",
-        "variant": "light workbench card on the felt field: full-width drop zone",
-        "capability": "enhance-speech"
-      },
-      {
-        "type": "prose",
-        "variant": "short answer under the tool, then two links: Enhance my reco",
-        "label": "Opening",
-        "emphasis": "lead"
-      },
-      {
-        "type": "row",
-        "children": [
-          {
-            "type": "group",
-            "span": 5,
-            "children": [
-              {
-                "type": "prose",
-                "source": "what-it-fixes",
-                "emphasis": "lead"
-              }
-            ]
-          },
-          {
-            "type": "group",
-            "span": 7,
-            "children": [
-              {
-                "type": "cards",
-                "variant": "four quiet surface cards, no icons, title and one paragraph",
-                "source": "what-it-fixes",
-                "collapse": "stack"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "steps",
-        "variant": "numbered plainly at text size, steps in a row on desktop, st",
-        "source": "how-to"
-      },
-      {
-        "type": "cards",
-        "variant": "four cards, each titled by the place to listen, paired with",
-        "source": "listen-for",
-        "collapse": "stack"
-      },
-      {
-        "type": "prose",
-        "variant": "a tone step: set on a surface band with the two research lin",
-        "source": "on-your-device",
-        "emphasis": "normal"
-      },
-      {
-        "type": "row",
-        "children": [
-          {
-            "type": "group",
-            "span": 7,
-            "children": [
-              {
-                "type": "cards",
-                "variant": "five cards, no icons",
-                "source": "made-for",
-                "collapse": "stack"
-              }
-            ]
-          },
-          {
-            "type": "group",
-            "span": 5,
-            "children": [
-              {
-                "type": "media",
-                "variant": "library photograph of a podcaster at a home desk, 3:2, round",
-                "source": "made-for"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "type": "table",
-        "variant": "surface table, header on surface-alt, tabular figures",
-        "source": "free-and-paid",
-        "mobilePresentation": "cards"
-      },
-      {
-        "type": "cards",
-        "variant": "five cards in a row of three then two, no numbers",
-        "source": "record-cleaner",
-        "collapse": "stack"
-      },
-      {
-        "type": "prose",
-        "source": "about",
-        "emphasis": "normal"
-      },
-      {
-        "type": "actions",
-        "variant": "one accent-filled action whose words are the tool's own verb",
-        "source": "start"
-      },
-      {
-        "type": "faq",
-        "variant": "questions open to answers, one style site-wide",
-        "source": "faq"
-      },
-      {
-        "type": "footer"
+      "displayFloorBoost": 1,
+      "textureOpacity": 0,
+      "motion": {
+        "duration": 0.5,
+        "distance": 1,
+        "ease": "cubic-bezier(0.3,0,0.2,1)"
       }
-    ]
-  }
-},
-  "routeCompositions": {
-  "/pricing/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "variant": "one title line and the lede, on the felt field; no buttons h",
-          "emphasis": "lead"
-        },
-        {
-          "type": "actions",
-          "variant": "the billing toggle, monthly open by default, with the saving",
-          "source": "plans"
-        },
-        {
-          "type": "cards",
-          "variant": "plan cards side by side: Free quiet, Pro with an accent band",
-          "source": "plans",
-          "collapse": "stack"
-        },
-        {
-          "type": "table",
-          "variant": "grouped rows, recommended column tinted, mobile stacks to la",
-          "source": "comparison",
-          "mobilePresentation": "cards"
-        },
-        {
-          "type": "faq",
-          "variant": "collapsed questions",
-          "source": "faq"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
+    },
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "The pauses should be silent.",
+      "lede": "Drop in a recording, hear the original against the cleaned file, and download it without uploading anything."
+    },
+    "signatureObject": "",
+    "subjectInventory": []
   },
-  "/contact/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "hero",
-          "variant": "title and one lede line",
-          "emphasis": "lead"
-        },
-        {
-          "type": "form",
-          "variant": "one column, fields with visible edges, one filled Send messa",
-          "capability": "contact-message",
-          "children": [
-            {
-              "type": "select",
-              "label": "What is it about",
-              "name": "topic",
-              "required": true
-            },
-            {
-              "type": "input",
-              "label": "Email to reply to",
-              "name": "email",
-              "required": true,
-              "inputType": "email"
-            },
-            {
-              "type": "textarea",
-              "label": "Your message",
-              "name": "message",
-              "required": true
-            }
-          ]
-        },
-        {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 4,
-              "children": [
-                {
-                  "type": "cards",
-                  "source": "what-to-write",
-                  "collapse": "stack"
-                }
-              ]
-            },
-            {
-              "type": "group",
-              "span": 4,
-              "children": [
-                {
-                  "type": "cards",
-                  "source": "what-to-include",
-                  "collapse": "stack"
-                }
-              ]
-            },
-            {
-              "type": "group",
-              "span": 4,
-              "children": [
-                {
-                  "type": "prose",
-                  "source": "what-to-expect",
-                  "emphasis": "normal"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/privacy/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "prose",
-          "source": "recordings",
-          "emphasis": "lead"
-        },
-        {
-          "type": "prose",
-          "source": "account-data"
-        },
-        {
-          "type": "prose",
-          "source": "cookies"
-        },
-        {
-          "type": "prose",
-          "source": "your-rights"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/terms/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "prose",
-          "source": "the-service",
-          "emphasis": "lead"
-        },
-        {
-          "type": "prose",
-          "source": "plans"
-        },
-        {
-          "type": "prose",
-          "source": "your-use"
-        },
-        {
-          "type": "prose",
-          "source": "as-is"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/cookies/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "prose",
-          "source": "cookies-used",
-          "emphasis": "lead"
-        },
-        {
-          "type": "prose",
-          "source": "not-used"
-        },
-        {
-          "type": "prose",
-          "source": "your-choice"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/refund/": {
-    "root": {
-      "type": "shell",
-      "children": [
-        {
-          "type": "nav"
-        },
-        {
-          "type": "prose",
-          "source": "when-refunded",
-          "emphasis": "lead"
-        },
-        {
-          "type": "prose",
-          "source": "not-refunded"
-        },
-        {
-          "type": "prose",
-          "source": "how-to-ask"
-        },
-        {
-          "type": "prose",
-          "source": "cancelling"
-        },
-        {
-          "type": "footer"
-        }
-      ]
-    }
-  },
-  "/": {
+  "composition": {
     "root": {
       "type": "shell",
       "children": [
@@ -801,411 +463,806 @@
         }
       ]
     }
-  }
-},
-  "capabilities": [
-  {
-    "id": "contact-message",
-    "title": "Contact message",
-    "summary": "Prepares the visitor's message (trimmed, whitespace collapsed) for the site's contact form, which the platform sends.",
-    "operation": "text-transform",
-    "params": {
-      "pipeline": [
-        "trim",
-        "collapse-whitespace"
-      ],
-      "sourceInput": "message"
-    },
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "The message is stored so the owner can answer it; see the privacy policy.",
-    "inputs": [
-      {
-        "id": "message",
-        "kind": "text",
-        "label": "Your message",
-        "required": true
-      },
-      {
-        "id": "email",
-        "kind": "text",
-        "label": "Email to reply to",
-        "required": true
-      },
-      {
-        "id": "topic",
-        "kind": "select",
-        "label": "What is it about",
-        "required": true,
-        "options": [
+  },
+  "routeCompositions": {
+    "/pricing/": {
+      "root": {
+        "type": "shell",
+        "children": [
           {
-            "value": "result",
-            "label": "A result that looks wrong"
+            "type": "nav"
           },
           {
-            "value": "feature",
-            "label": "A feature you need"
+            "type": "hero",
+            "variant": "one title line and the lede, on the felt field; no buttons h",
+            "emphasis": "lead"
           },
           {
-            "value": "billing",
-            "label": "A plan or billing question"
+            "type": "actions",
+            "variant": "the billing toggle, monthly open by default, with the saving",
+            "source": "plans"
           },
           {
-            "value": "privacy",
-            "label": "Privacy"
+            "type": "cards",
+            "variant": "plan cards side by side: Free quiet, Pro with an accent band",
+            "source": "plans",
+            "collapse": "stack"
+          },
+          {
+            "type": "table",
+            "variant": "grouped rows, recommended column tinted, mobile stacks to la",
+            "source": "comparison",
+            "mobilePresentation": "cards"
+          },
+          {
+            "type": "faq",
+            "variant": "collapsed questions",
+            "source": "faq"
+          },
+          {
+            "type": "footer"
           }
         ]
       }
-    ],
-    "outputs": [
-      {
-        "kind": "text",
-        "label": "Message ready to send"
-      }
-    ],
-    "states": {
-      "idle": "form empty, Send message not ready",
-      "working": "status line says Sending",
-      "success": "status line says the message was sent",
-      "error": "status line names the empty field",
-      "empty": "No result yet"
     },
-    "validation": [
-      {
-        "id": "message-required",
-        "rule": "message non-empty",
-        "message": "Write a few words about what happened"
-      },
-      {
-        "id": "email-required",
-        "rule": "email contains @",
-        "message": "Add an email so there is somewhere to reply"
+    "/contact/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "title and one lede line",
+            "emphasis": "lead"
+          },
+          {
+            "type": "form",
+            "variant": "one column, fields with visible edges, one filled Send messa",
+            "capability": "contact-message",
+            "children": [
+              {
+                "type": "select",
+                "label": "What is it about",
+                "name": "topic",
+                "required": true
+              },
+              {
+                "type": "input",
+                "label": "Email to reply to",
+                "name": "email",
+                "required": true,
+                "inputType": "email"
+              },
+              {
+                "type": "textarea",
+                "label": "Your message",
+                "name": "message",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 4,
+                "children": [
+                  {
+                    "type": "cards",
+                    "source": "what-to-write",
+                    "collapse": "stack"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 4,
+                "children": [
+                  {
+                    "type": "cards",
+                    "source": "what-to-include",
+                    "collapse": "stack"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 4,
+                "children": [
+                  {
+                    "type": "prose",
+                    "source": "what-to-expect",
+                    "emphasis": "normal"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "footer"
+          }
+        ]
       }
-    ],
-    "limits": {},
-    "telemetry": [
-      "contact-message-run"
-    ]
-  }
-],
+    },
+    "/privacy/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "prose",
+            "source": "recordings",
+            "emphasis": "lead"
+          },
+          {
+            "type": "prose",
+            "source": "account-data"
+          },
+          {
+            "type": "prose",
+            "source": "cookies"
+          },
+          {
+            "type": "prose",
+            "source": "your-rights"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/terms/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "prose",
+            "source": "the-service",
+            "emphasis": "lead"
+          },
+          {
+            "type": "prose",
+            "source": "plans"
+          },
+          {
+            "type": "prose",
+            "source": "your-use"
+          },
+          {
+            "type": "prose",
+            "source": "as-is"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/cookies/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "prose",
+            "source": "cookies-used",
+            "emphasis": "lead"
+          },
+          {
+            "type": "prose",
+            "source": "not-used"
+          },
+          {
+            "type": "prose",
+            "source": "your-choice"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/refund/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "prose",
+            "source": "when-refunded",
+            "emphasis": "lead"
+          },
+          {
+            "type": "prose",
+            "source": "not-refunded"
+          },
+          {
+            "type": "prose",
+            "source": "how-to-ask"
+          },
+          {
+            "type": "prose",
+            "source": "cancelling"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "one compact title line above the tool, text-title size, ligh",
+            "emphasis": "lead"
+          },
+          {
+            "type": "tool",
+            "variant": "light workbench card on the felt field: full-width drop zone",
+            "capability": "enhance-speech"
+          },
+          {
+            "type": "prose",
+            "variant": "short answer under the tool, then two links: Enhance my reco",
+            "label": "Opening",
+            "emphasis": "lead"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "prose",
+                    "source": "what-it-fixes",
+                    "emphasis": "lead"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "cards",
+                    "variant": "four quiet surface cards, no icons, title and one paragraph",
+                    "source": "what-it-fixes",
+                    "collapse": "stack"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "steps",
+            "variant": "numbered plainly at text size, steps in a row on desktop, st",
+            "source": "how-to"
+          },
+          {
+            "type": "cards",
+            "variant": "four cards, each titled by the place to listen, paired with",
+            "source": "listen-for",
+            "collapse": "stack"
+          },
+          {
+            "type": "prose",
+            "variant": "a tone step: set on a surface band with the two research lin",
+            "source": "on-your-device",
+            "emphasis": "normal"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "cards",
+                    "variant": "five cards, no icons",
+                    "source": "made-for",
+                    "collapse": "stack"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "media",
+                    "variant": "library photograph of a podcaster at a home desk, 3:2, round",
+                    "source": "made-for"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "variant": "surface table, header on surface-alt, tabular figures",
+            "source": "free-and-paid",
+            "mobilePresentation": "cards"
+          },
+          {
+            "type": "cards",
+            "variant": "five cards in a row of three then two, no numbers",
+            "source": "record-cleaner",
+            "collapse": "stack"
+          },
+          {
+            "type": "prose",
+            "source": "about",
+            "emphasis": "normal"
+          },
+          {
+            "type": "actions",
+            "variant": "one accent-filled action whose words are the tool's own verb",
+            "source": "start"
+          },
+          {
+            "type": "faq",
+            "variant": "questions open to answers, one style site-wide",
+            "source": "faq"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    }
+  },
+  "capabilities": [
+    {
+      "id": "contact-message",
+      "title": "Contact message",
+      "summary": "Prepares the visitor's message (trimmed, whitespace collapsed) for the site's contact form, which the platform sends.",
+      "operation": "text-transform",
+      "params": {
+        "pipeline": [
+          "trim",
+          "collapse-whitespace"
+        ],
+        "sourceInput": "message"
+      },
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "The message is stored so the owner can answer it; see the privacy policy.",
+      "inputs": [
+        {
+          "id": "message",
+          "kind": "text",
+          "label": "Your message",
+          "required": true
+        },
+        {
+          "id": "email",
+          "kind": "text",
+          "label": "Email to reply to",
+          "required": true
+        },
+        {
+          "id": "topic",
+          "kind": "select",
+          "label": "What is it about",
+          "required": true,
+          "options": [
+            {
+              "value": "result",
+              "label": "A result that looks wrong"
+            },
+            {
+              "value": "feature",
+              "label": "A feature you need"
+            },
+            {
+              "value": "billing",
+              "label": "A plan or billing question"
+            },
+            {
+              "value": "privacy",
+              "label": "Privacy"
+            }
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "kind": "text",
+          "label": "Message ready to send"
+        }
+      ],
+      "states": {
+        "idle": "form empty, Send message not ready",
+        "working": "status line says Sending",
+        "success": "status line says the message was sent",
+        "error": "status line names the empty field",
+        "empty": "No result yet"
+      },
+      "validation": [
+        {
+          "id": "message-required",
+          "rule": "message non-empty",
+          "message": "Write a few words about what happened"
+        },
+        {
+          "id": "email-required",
+          "rule": "email contains @",
+          "message": "Add an email so there is somewhere to reply"
+        }
+      ],
+      "limits": {},
+      "telemetry": [
+        "contact-message-run"
+      ]
+    }
+  ],
   "toolSpecs": [
-  {
-    "id": "enhance-speech",
-    "title": "AI Audio Enhancer",
-    "jtbd": "Take a recorded speech audio file the visitor drops in, remove background noise, brighten muffled voice and level loudness on the visitor's device, then give a one-click original/enhanced preview and a downloadable cleaned file.",
-    "inputs": [
-      {
-        "id": "file",
-        "kind": "file",
-        "label": "Add your recording",
-        "required": true,
-        "typical": {
-          "kind": "speech",
-          "profile": "a 10-40 minute podcast episode or interview as WAV or MP3, 20-200 MB, one or two voices recorded with a USB or laptop microphone in an untreated room"
-        }
-      },
-      {
-        "id": "noise-reduction",
-        "kind": "number",
-        "label": "Noise reduction",
-        "placeholder": "9"
-      },
-      {
-        "id": "voice-brightness",
-        "kind": "number",
-        "label": "Voice brightness",
-        "placeholder": "6"
-      }
-    ],
-    "output": {
-      "label": "Cleaned recording",
-      "description": "Decode with the Web Audio API; run an open speech-enhancement model (DeepFilterNet/RNNoise style, about 10 MB, loaded from the site's own files after the visitor picks a file) scaled by noise_reductio"
-    },
-    "acceptance": [
-      {
-        "id": "clean-a-file",
-        "given": {
-          "noise-reduction": "9",
-          "voice-brightness": "6"
-        },
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "Enhanced"
-          }
-        ],
-        "actions": [
-          {
-            "do": "wait-for",
-            "target": "[data-tool-output]",
-            "attr": "data-state",
-            "value": "ready",
-            "timeoutMs": 8000
-          },
-          {
-            "do": "click",
-            "target": "@primary"
-          },
-          {
-            "do": "wait-for",
-            "target": "[data-tool-output]",
-            "attr": "data-state",
-            "value": "success",
-            "timeoutMs": 8000
-          },
-          {
-            "do": "assert-attr",
-            "target": "[data-clip=enhanced]",
-            "attr": "aria-pressed",
-            "equals": "false"
-          },
-          {
-            "do": "click",
-            "target": "[data-clip=enhanced]"
-          },
-          {
-            "do": "expect-audio"
-          },
-          {
-            "do": "assert-attr",
-            "target": "[data-clip=enhanced]",
-            "attr": "aria-pressed",
-            "equals": "true"
-          },
-          {
-            "do": "download",
-            "target": "Download cleaned file",
-            "type": "mp3",
-            "minSeconds": 1
-          }
-        ],
-        "files": {
-          "file": {
-            "name": "episode-draft.wav",
-            "mimeType": "audio/wav",
-            "base64": "UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQAAAAA="
-          }
-        }
-      },
-      {
-        "id": "not-an-audio-file",
-        "given": {},
-        "expect": [
-          {
-            "kind": "contains",
-            "value": "That is not an audio file"
-          }
-        ],
-        "files": {
-          "file": {
-            "name": "notes.csv",
-            "mimeType": "text/csv",
-            "base64": "YSxiCjEsMgo="
+    {
+      "id": "enhance-speech",
+      "title": "AI Audio Enhancer",
+      "jtbd": "Take a recorded speech audio file the visitor drops in, remove background noise, brighten muffled voice and level loudness on the visitor's device, then give a one-click original/enhanced preview and a downloadable cleaned file.",
+      "inputs": [
+        {
+          "id": "file",
+          "kind": "file",
+          "label": "Add your recording",
+          "required": true,
+          "typical": {
+            "kind": "speech",
+            "profile": "a 10-40 minute podcast episode or interview as WAV or MP3, 20-200 MB, one or two voices recorded with a USB or laptop microphone in an untreated room"
           }
         },
-        "expectedState": "error"
-      }
+        {
+          "id": "noise-reduction",
+          "kind": "number",
+          "label": "Noise reduction",
+          "placeholder": "9"
+        },
+        {
+          "id": "voice-brightness",
+          "kind": "number",
+          "label": "Voice brightness",
+          "placeholder": "6"
+        }
+      ],
+      "output": {
+        "label": "Cleaned recording",
+        "description": "Decode with the Web Audio API; run an open speech-enhancement model (DeepFilterNet/RNNoise style, about 10 MB, loaded from the site's own files after the visitor picks a file) scaled by noise_reductio"
+      },
+      "acceptance": [
+        {
+          "id": "clean-a-file",
+          "given": {
+            "noise-reduction": "9",
+            "voice-brightness": "6"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "Enhanced"
+            }
+          ],
+          "actions": [
+            {
+              "do": "wait-for",
+              "target": "[data-tool-output]",
+              "attr": "data-state",
+              "value": "ready",
+              "timeoutMs": 8000
+            },
+            {
+              "do": "click",
+              "target": "@primary"
+            },
+            {
+              "do": "wait-for",
+              "target": "[data-tool-output]",
+              "attr": "data-state",
+              "value": "success",
+              "timeoutMs": 8000
+            },
+            {
+              "do": "assert-attr",
+              "target": "[data-clip=enhanced]",
+              "attr": "aria-pressed",
+              "equals": "false"
+            },
+            {
+              "do": "click",
+              "target": "[data-clip=enhanced]"
+            },
+            {
+              "do": "expect-audio"
+            },
+            {
+              "do": "assert-attr",
+              "target": "[data-clip=enhanced]",
+              "attr": "aria-pressed",
+              "equals": "true"
+            },
+            {
+              "do": "download",
+              "target": "Download cleaned file",
+              "type": "mp3",
+              "minSeconds": 1
+            }
+          ],
+          "files": {
+            "file": {
+              "name": "episode-draft.wav",
+              "mimeType": "audio/wav",
+              "base64": "UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQAAAAA="
+            }
+          }
+        },
+        {
+          "id": "not-an-audio-file",
+          "given": {},
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "That is not an audio file"
+            }
+          ],
+          "files": {
+            "file": {
+              "name": "notes.csv",
+              "mimeType": "text/csv",
+              "base64": "YSxiCjEsMgo="
+            }
+          },
+          "expectedState": "error"
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "The file is read, cleaned and saved in the visitor's browser. The speech-enhancement model is downloaded from the site's own files on first use; no audio leaves the device."
+    }
+  ],
+  "runtimeRequirements": {
+    "requiresCapability": true,
+    "requiredCapabilityOperations": [
+      "file-transform"
     ],
-    "execution": "client",
-    "privacy": "in-browser",
-    "privacyNote": "The file is read, cleaned and saved in the visitor's browser. The speech-enhancement model is downloaded from the site's own files on first use; no audio leaves the device."
-  }
-],
-  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":["file-transform"],"toolPromises":["Take a recorded speech audio file the visitor drops in, remove background noise, brighten muffled voice and level loudness on the visitor's device, then give a one-click original/enhanced preview and a downloadable cleaned file."],"requiresAuth":true,"requiresBilling":false},
+    "toolPromises": [
+      "Take a recorded speech audio file the visitor drops in, remove background noise, brighten muffled voice and level loudness on the visitor's device, then give a one-click original/enhanced preview and a downloadable cleaned file."
+    ],
+    "requiresAuth": true,
+    "requiresBilling": false
+  },
   "publicSalesAllowed": false,
-  "freeFirstLaunch": {"reason":"no_domain","deferred":["own_domain","google_sign_in","payment_platform"]},
-  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "runtimePrivacy": {
+    "analytics": "aggregate",
+    "requiresConsent": false
+  },
   "demandSelectionHash": "5d0b1fa4281094bd6c2529ce264ebbf74fbb908143477fb8a2332472bb02fc3b",
   "assetPlan": [
-  {
-    "path": "/images/home-podcaster.jpg",
-    "subject": "A podcaster recording at a home desk with a USB microphone in an untreated room",
-    "purpose": "",
-    "alt": "A person speaking into a USB microphone at a home desk with a laptop",
-    "source": "https://images.pexels.com/photos/7598549/pexels-photo-7598549.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
-    "sourcePage": "https://www.pexels.com/photo/women-in-a-studio-7598549/",
-    "license": "pexels-license",
-    "attribution": "cottonbro studio via Pexels",
-    "kind": "decorative",
-    "role": "section-media",
-    "route": "/",
-    "sectionId": "made-for",
-    "recordKey": null,
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null,
-    "treatment": "Set to its column width at 3:2 with the card radius, unfiltered, on the light surface band beside the cards",
-    "shape": "3:2 with 14px corners",
-    "caption": "A home setup like this picks up the room along with the voice."
-  },
-  {
-    "path": "/images/entities/tier-free.svg",
-    "subject": "Free",
-    "purpose": "",
-    "alt": "Free",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "tier-free",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/tier-pro.svg",
-    "subject": "Pro",
-    "purpose": "",
-    "alt": "Pro",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "tier-pro",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/tier-studio.svg",
-    "subject": "Studio",
-    "purpose": "",
-    "alt": "Studio",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "tier-studio",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/pro.svg",
-    "subject": "Pro (monthly or yearly)",
-    "purpose": "",
-    "alt": "Pro (monthly or yearly)",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "pro",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/studio.svg",
-    "subject": "Studio (monthly or yearly)",
-    "purpose": "",
-    "alt": "Studio (monthly or yearly)",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "studio",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  },
-  {
-    "path": "/images/entities/pack.svg",
-    "subject": "60-Minute Pack",
-    "purpose": "",
-    "alt": "60-Minute Pack",
-    "source": "ai-generated-original",
-    "sourcePage": null,
-    "license": "ai-generated-original",
-    "attribution": "",
-    "kind": "decorative",
-    "role": "entity-icon",
-    "route": null,
-    "sectionId": null,
-    "recordKey": "pack",
-    "generatedSvg": null,
-    "generationPrompt": null,
-    "fallbackQuery": null
-  }
-],
+    {
+      "path": "/images/home-podcaster.jpg",
+      "subject": "A podcaster recording at a home desk with a USB microphone in an untreated room",
+      "purpose": "",
+      "alt": "A person speaking into a USB microphone at a home desk with a laptop",
+      "source": "https://images.pexels.com/photos/7598549/pexels-photo-7598549.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/women-in-a-studio-7598549/",
+      "license": "pexels-license",
+      "attribution": "cottonbro studio via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/",
+      "sectionId": "made-for",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "Set to its column width at 3:2 with the card radius, unfiltered, on the light surface band beside the cards",
+      "shape": "3:2 with 14px corners",
+      "caption": "A home setup like this picks up the room along with the voice."
+    },
+    {
+      "path": "/images/entities/tier-free.svg",
+      "subject": "Free",
+      "purpose": "",
+      "alt": "Free",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "tier-free",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/tier-pro.svg",
+      "subject": "Pro",
+      "purpose": "",
+      "alt": "Pro",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "tier-pro",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/tier-studio.svg",
+      "subject": "Studio",
+      "purpose": "",
+      "alt": "Studio",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "tier-studio",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/pro.svg",
+      "subject": "Pro (monthly or yearly)",
+      "purpose": "",
+      "alt": "Pro (monthly or yearly)",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "pro",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/studio.svg",
+      "subject": "Studio (monthly or yearly)",
+      "purpose": "",
+      "alt": "Studio (monthly or yearly)",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "studio",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/pack.svg",
+      "subject": "60-Minute Pack",
+      "purpose": "",
+      "alt": "60-Minute Pack",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "pack",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    }
+  ],
   "recipeCss": ":root{--background:#0C4A47;--surface:#125955;--surface-alt:#1B6B66;--text:#F3F6F5;--paper:#F3F6F5;--paper-alt:#E2EAE8;--ink:#132220;--accent:#F0B441;--on-accent:#132220;--secondary:#9FD8CF;--line:#5E7B77;--radius:14px;--control-edge:#5E7B77;--wave:#9FD8CF;--wave-original:#7FA39E}\nhtml{background:var(--background);color:var(--text)}\nbody{font-family:var(--font);line-height:1.6}\nh1,h2,h3{font-family:var(--headingFont);font-weight:600;letter-spacing:0;text-wrap:balance}\np{text-wrap:pretty}\n.ss-hero-head h1,.ss-section>h2{color:var(--text)}\n.ss-tool,.band,.card,.ss-hero-intro p,.ss-plans,.ss-faq,figure{background:var(--paper);color:var(--ink)}\n.ss-tool{border-radius:var(--radius);border:0;box-shadow:none}\n.ss-drop{border:2px dashed var(--control-edge);border-radius:calc(var(--radius) - 6px);background:var(--paper);color:var(--ink)}\n.ss-drop:hover{border-color:var(--accent)}\n.ss-drop.is-over{border-color:#C98A12;border-style:solid;background:#FFF4DE}\n.ss-drop .ss-choose{background:var(--ink);color:var(--paper);border:0;border-radius:10px;min-height:48px}\n.ss-drop .ss-choose:hover{background:#263B37}\n.ss-drop .ss-choose:active{background:#0C1513;transform:scale(.98)}\nbutton.ss-primary{background:var(--accent);color:var(--on-accent);border:0;border-radius:10px;min-height:48px;box-shadow:none}\nbutton.ss-primary:hover{background:#E3A52F}\nbutton.ss-primary:active{background:#D5961F;transform:scale(.98)}\nbutton.ss-primary[aria-disabled=true]{opacity:.45;cursor:not-allowed}\nbutton.ss-primary[aria-disabled=true]:hover{background:var(--accent)}\nbutton.ss-secondary{background:var(--paper);color:var(--ink);border:2px solid var(--ink);border-radius:10px;min-height:48px}\nbutton.ss-secondary:hover{background:var(--paper-alt)}\nbutton.ss-secondary:active{background:#CFDBD8}\nbutton.ss-secondary[aria-pressed=true]{background:var(--secondary);border-color:#132220}\nbutton:focus-visible,.ss-drop:focus-within,summary:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--secondary);outline-offset:2px}\ninput,select,textarea{border:2px solid var(--control-edge);border-radius:10px;background:var(--paper);color:var(--ink);min-height:48px}\ninput:hover,select:hover,textarea:hover{border-color:var(--ink)}\ninput[type=range]{appearance:none;border:0;background:transparent;height:32px}\ninput[type=range]::-webkit-slider-runnable-track{height:6px;background:#B9CCC8;border-radius:3px}\ninput[type=range]::-moz-range-track{height:6px;background:#B9CCC8;border-radius:3px}\ninput[type=range]::-webkit-slider-thumb{appearance:none;width:20px;height:20px;border-radius:50%;background:var(--accent);border:2px solid var(--ink);margin-top:-7px}\ninput[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:var(--accent);border:2px solid var(--ink)}\ninput[type=range]:hover::-webkit-slider-thumb{width:22px;height:22px;margin-top:-8px}\nselect{appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--ink) 50%),linear-gradient(135deg,var(--ink) 50%,transparent 50%);background-position:calc(100% - 20px) 50%,calc(100% - 14px) 50%;background-size:6px 6px;background-repeat:no-repeat;padding-right:36px}\n.ss-tool-more summary{cursor:pointer;min-height:44px;color:var(--ink)}\n.ss-tool-more summary:hover{color:#0C4A47}\n.wave{display:block;width:100%;height:72px}\n.wave-bar{fill:var(--wave)}\n.wave-original .wave-bar{fill:var(--wave-original)}\n.wave-enter{animation:wave-in 200ms cubic-bezier(.3,0,.2,1) both}\n@keyframes wave-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}\n.progress{height:8px;background:var(--paper-alt);border-radius:4px}\n.progress>span{display:block;height:100%;background:var(--accent);border-radius:4px;transition:width 300ms ease}\n.card{border-radius:var(--radius);border:0;box-shadow:none}\n.band{color:var(--ink)}\ntable{background:var(--paper);color:var(--ink)}\nth{background:var(--paper-alt)}\ntd,th{font-variant-numeric:tabular-nums}\na.quiet{text-decoration:underline;text-underline-offset:3px;color:inherit}\na.quiet:hover{color:#0C4A47}\n@media (prefers-reduced-motion:reduce){.wave-enter{animation:none}.progress>span{transition:none}button.ss-primary:active,.ss-drop .ss-choose:active{transform:none}}",
-  "qualityData": {"cloudUploads":false,"retentionDays":0,"donation":false},
+  "qualityData": {
+    "cloudUploads": false,
+    "retentionDays": 0,
+    "donation": false
+  },
   "qualityContractVersion": "site-factory-v2.1@2.1.0",
   "runtimeCapabilityTruth": {
-  "executableCapabilityIds": [
-    "contact-message",
-    "enhance-speech"
+    "executableCapabilityIds": [
+      "contact-message",
+      "enhance-speech"
+    ],
+    "authE2E": false,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&display=swap",
+    "https://fonts.googleapis.com/css2?family=Bitter:wght@400;700&display=swap"
   ],
-  "authE2E": false,
-  "billingE2E": false,
-  "backendMode": "WORKER_REQUIRED"
-},
-  "fontLinks": ["https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Bitter:wght@400;700&display=swap"],
   "ogImage": "/images/home-podcaster.jpg",
   "brandLogo": "/brand/logo.svg",
   "footerGroups": [
-  {
-    "title": "Tool",
-    "links": [
-      {
-        "label": "AI Audio Enhancer",
-        "href": "/"
-      }
-    ]
-  },
-  {
-    "title": "Plans",
-    "links": [
-      {
-        "label": "Pricing",
-        "href": "/pricing/"
-      },
-      {
-        "label": "Refund policy",
-        "href": "/refund/"
-      }
-    ]
-  },
-  {
-    "title": "Policies",
-    "links": [
-      {
-        "label": "Privacy policy",
-        "href": "/privacy/"
-      },
-      {
-        "label": "Terms of service",
-        "href": "/terms/"
-      },
-      {
-        "label": "Cookie policy",
-        "href": "/cookies/"
-      },
-      {
-        "label": "Contact",
-        "href": "/contact/"
-      }
+    {
+      "title": "Tool",
+      "links": [
+        {
+          "label": "AI Audio Enhancer",
+          "href": "/"
+        }
+      ]
+    },
+    {
+      "title": "Plans",
+      "links": [
+        {
+          "label": "Pricing",
+          "href": "/pricing/"
+        },
+        {
+          "label": "Refund policy",
+          "href": "/refund/"
+        }
+      ]
+    },
+    {
+      "title": "Policies",
+      "links": [
+        {
+          "label": "Privacy policy",
+          "href": "/privacy/"
+        },
+        {
+          "label": "Terms of service",
+          "href": "/terms/"
+        },
+        {
+          "label": "Cookie policy",
+          "href": "/cookies/"
+        },
+        {
+          "label": "Contact",
+          "href": "/contact/"
+        }
+      ]
+    }
+  ],
+  "footerNote": "An independent site run by its owner, not affiliated with Adobe, LALAL.AI or any other company named on these pages. Your recordings are processed in your browser and never uploaded.",
+  "freeFirstLaunch": {
+    "reason": "no_domain",
+    "deferred": [
+      "own_domain",
+      "google_sign_in",
+      "payment_platform"
     ]
   }
-],
-  "footerNote": "An independent site run by its owner, not affiliated with Adobe, LALAL.AI or any other company named on these pages. Your recordings are processed in your browser and never uploaded."
 }
