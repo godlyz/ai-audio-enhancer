@@ -68,9 +68,11 @@ export default function PricingPage({ route, content, config }: NativeRouteProps
           <section className="ae-section ae-compare" id="comparison" aria-labelledby="ae-compare-title">
             <h2 id="ae-compare-title">{comparison.title}</h2>
             <p className="ae-lede">{inline(comparison.body ?? "")}</p>
-            <p className="ae-checked">
-              Checked <time dateTime={comparison.table.lastCheckedAt}>{comparison.table.lastCheckedAt}</time>
-            </p>
+            {comparison.table.lastCheckedAt ? (
+              <p className="ae-checked">
+                Checked <time dateTime={comparison.table.lastCheckedAt}>{comparison.table.lastCheckedAt}</time>
+              </p>
+            ) : null}
             <div className="ss-scroll">
               <table>
                 <caption>{comparison.table.caption}</caption>

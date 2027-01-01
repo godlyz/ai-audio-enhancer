@@ -73,7 +73,7 @@ const primary = {
   footerNavLabel: "Site pages",
   account: "Account",
   footerGroupsTitle: "Site pages",
-  backToTop: "Back to the enhancer",
+  backToTop: "Enhance this recording",
   // Contact
   contactName: "Your name",
   contactEmail: "Email for the reply",
