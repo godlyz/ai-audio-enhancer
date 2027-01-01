@@ -935,3 +935,41 @@ a.ss-button {
 @container ss-four-plans (min-width: 70rem) {
   .ss-plans { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+
+/* Home page length (post-launch item: ~5 screens at 1440x900): keep every
+   section, heading and sentence, but close the section rhythm one scale step
+   and set two pairs of short adjacent sections side by side at desktop width. */
+@media (min-width: 72rem) {
+  main > .ae-duo {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: var(--ss-gutter);
+    align-items: start;
+  }
+  main > .ss-section .ss-faq {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: var(--ss-group);
+    align-items: start;
+  }
+  /* Home only (the hero tool is this page's own): close the rhythm one more
+     step and give the tool box its content's height instead of a forced
+     first screen, so the page reads in about five screens at 1440x900. */
+  main:has(> .ss-hero#tool) > .ss-hero,
+  main:has(> .ss-hero#tool) > .ss-section { padding-block-end: var(--ss-group); }
+  main:has(> .ss-hero#tool) > .ss-section,
+  main:has(> .ss-hero#tool) .ae-duo > .ss-section { padding-block-start: var(--ss-group); }
+  main:has(> .ss-hero#tool) ~ .ss-footer { padding-block-start: var(--ss-group); }
+  main:has(> .ss-hero#tool) .ss-hero-tool .ss-tool:has(> .ss-tool-body > .ss-tool-part > .ss-drop) {
+    min-block-size: min(36rem, 100svh - var(--ss-first-screen-top, 11rem));
+  }
+  /* What-it-fixes cards in one row of four at wide desktop widths. */
+  @media (min-width: 80rem) {
+    main:has(> .ss-hero#tool) > #what-it-fixes .ss-cards { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  }
+  /* The same one-step-closer rhythm for the page's item grids. */
+  main:has(> .ss-hero#tool) .ss-points,
+  main:has(> .ss-hero#tool) .ss-cards { gap: var(--ss-related); }
+  main:has(> .ss-hero#tool) .ss-faq-item > summary { padding-block: var(--space-2xs-xs); }
+}
+

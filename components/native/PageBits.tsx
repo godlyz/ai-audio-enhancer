@@ -50,10 +50,8 @@ export function DataTable({ table }: { table: CopyTable }) {
  * A page's sections in content order: a reading column for prose, Points or Cards for item lists, steps as an
  * ordered list, a table, and the FAQ rows in the section whose id is `faq`. `cards` names the ids set as cards.
  */
-export function CopySections({ sections, faq, cards = [] }: { sections: CopySection[]; faq?: { question: string; answer: string }[]; cards?: string[] }) {
-  return (
-    <>
-      {sections.map((section) => {
+export function CopySections({ sections, faq, cards = [], duos = [] }: { sections: CopySection[]; faq?: { question: string; answer: string }[]; cards?: string[]; duos?: [string, string][] }) {
+  const render = (section: CopySection) => {
         const items = (section.items ?? []).map((item, index) => ({ title: item.title, text: item.text ?? item.body, key: `${section.id}-${index}` }));
         const steps = section.steps ?? [];
         const body = section.body ? <p>{inline(section.body)}</p> : null;
@@ -89,9 +87,29 @@ export function CopySections({ sections, faq, cards = [] }: { sections: CopySect
             {section.id === "faq" && faq?.length ? <Faq items={faq} /> : null}
           </Section>
         );
-      })}
-    </>
-  );
+  };
+  /* Pairs named by the page set two short adjacent sections side by side at
+     desktop width (a layout change only: ids, order and every sentence stay). */
+  const blocks: ReactNode[] = [];
+  let index = 0;
+  while (index < sections.length) {
+    const section = sections[index];
+    const next = sections[index + 1];
+    const duo = next ? duos.find(([first, second]) => first === section.id && second === next.id) : undefined;
+    if (duo) {
+      blocks.push(
+        <div className="ae-duo" key={duo.join("-")}>
+          {render(section)}
+          {render(next)}
+        </div>
+      );
+      index += 2;
+    } else {
+      blocks.push(render(section));
+      index += 1;
+    }
+  }
+  return <>{blocks}</>;
 }
 
 /** The page's last section: one action in the tool's own verb, back to this page's tool. */
