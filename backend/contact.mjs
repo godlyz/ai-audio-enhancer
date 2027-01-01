@@ -43,26 +43,3 @@ export async function handleContact(request, env, path) {
   return json({ ok: true, message: "Your message is stored. The site's owner replies to the email you gave." });
 }
 
-export async function handleEvents(request, env, path) {
-  if (request.method !== "POST") return json({ error: "method_not_allowed" }, 405, { Allow: "POST" });
-  if (!env.DB) return json({ ok: false }, 202);
-  let body;
-  try {
-    body = await request.json();
-  } catch {
-    return json({ error: "bad_request" }, 400);
-  }
-  const name = String(body?.name ?? "").slice(0, 80);
-  if (!name) return json({ error: "bad_request" }, 400);
-  // Aggregate only: the session id and any attempt identifier that came along are dropped here.
-  const props = { ...(body?.props ?? {}) };
-  for (const k of Object.keys(props)) if (/sid|attempt|session|email/i.test(k)) delete props[k];
-  if (env.SHIPSITE_EVENT_VERSION) props.site_version_id = env.SHIPSITE_EVENT_VERSION;
-  try {
-    await env.DB.prepare("INSERT INTO site_events (name, path, props, created_at) VALUES (?, ?, ?, ?)")
-      .bind(name, String(body?.path ?? path).slice(0, 300), JSON.stringify(props).slice(0, 8000), new Date().toISOString()).run();
-  } catch (error) {
-    console.error("events-store-failed", error?.message);
-  }
-  return json({ ok: true }, 202);
-}

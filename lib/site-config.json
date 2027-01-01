@@ -236,15 +236,45 @@
   ],
   "footerGroups": [
     {
-      "title": "Tools",
+      "title": "Tool",
       "links": [
         {
-          "label": "Audio enhancer",
+          "label": "AI Audio Enhancer",
           "href": "/"
+        }
+      ]
+    },
+    {
+      "title": "Plans",
+      "links": [
+        {
+          "label": "Pricing",
+          "href": "/pricing/"
         },
         {
-          "label": "Noise removal",
-          "href": "/remove-background-noise-from-audio/"
+          "label": "Refund policy",
+          "href": "/refund/"
+        }
+      ]
+    },
+    {
+      "title": "Policies",
+      "links": [
+        {
+          "label": "Privacy policy",
+          "href": "/privacy/"
+        },
+        {
+          "label": "Terms of service",
+          "href": "/terms/"
+        },
+        {
+          "label": "Cookie policy",
+          "href": "/cookies/"
+        },
+        {
+          "label": "Contact",
+          "href": "/contact/"
         }
       ]
     }
@@ -1211,51 +1241,6 @@
   ],
   "ogImage": "/images/home-podcaster.jpg",
   "brandLogo": "/brand/logo.svg",
-  "footerGroups": [
-    {
-      "title": "Tool",
-      "links": [
-        {
-          "label": "AI Audio Enhancer",
-          "href": "/"
-        }
-      ]
-    },
-    {
-      "title": "Plans",
-      "links": [
-        {
-          "label": "Pricing",
-          "href": "/pricing/"
-        },
-        {
-          "label": "Refund policy",
-          "href": "/refund/"
-        }
-      ]
-    },
-    {
-      "title": "Policies",
-      "links": [
-        {
-          "label": "Privacy policy",
-          "href": "/privacy/"
-        },
-        {
-          "label": "Terms of service",
-          "href": "/terms/"
-        },
-        {
-          "label": "Cookie policy",
-          "href": "/cookies/"
-        },
-        {
-          "label": "Contact",
-          "href": "/contact/"
-        }
-      ]
-    }
-  ],
   "footerNote": "An independent site run by its owner, not affiliated with Adobe, LALAL.AI or any other company named on these pages. Your recordings are processed in your browser and never uploaded.",
   "freeFirstLaunch": {
     "reason": "no_domain",
@@ -1264,5 +1249,8 @@
       "google_sign_in",
       "payment_platform"
     ]
+  },
+  "analyticsTags": {
+    "ga4": "G-BM32P1X2MW"
   }
 }
