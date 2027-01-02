@@ -19,7 +19,7 @@
     {
       "id": "what-it-fixes",
       "title": "What it fixes",
-      "body": "Four problems show up in nearly every recording made at home or in a hotel room. The tool works on all of them in a single pass, with nothing to set up first.",
+      "body": "Four problems show up in nearly every recording made at home or in a hotel room. The tool works on all of them in a single pass, with nothing to set up first.\n\nIn plain terms, an AI audio enhancer separates spoken words from steady room noise, restores upper-frequency consonant clarity and levels quiet and loud passages into one consistent voice track. Here, that pass runs locally in your browser through Web Audio and an open speech-enhancement model, exporting a 320 kbps MP3 with nothing uploaded to a server. Every claim is verifiable on your own file: switch between Original and Enhanced at the same timestamp, listen to the pauses between sentences, and check your browser's Network panel while a file processes to confirm no audio leaves your device.\n\nConcrete example: take a 3-minute home-desk podcast intro recorded as a WAV or MP3 roughly a hand's width from a USB microphone while a laptop fan hums underneath and the speaker drops their voice on the closing sentence. Drop that recording into the tool above and run one pass with the default settings. Check three spots with the Original and Enhanced toggle before downloading: a two-second pause between sentences, where the steady fan hiss should drop close to silence; a quick phrase packed with s, t and k endings, where consonants should sharpen without turning metallic; and the quieter closing line, which should sit near the same listening level as the opening. Once all three check out, save the cleaned 320 kbps MP3.",
       "items": [
         {
           "title": "Background noise",
@@ -35,7 +35,7 @@
         },
         {
           "title": "Room echo",
-          "body": "Bare walls and hard floors leave a short tail after every word. The tool reduces this echo. A long, church-like reverberation in a large empty room is the hardest case, and some of it may remain."
+          "body": "Bare walls and hard floors leave a short tail after every word. The tool reduces this echo. A long, church-like reverberation in a large empty room is the hardest case, and some of it may remain. When room reflections are the main issue, the [remove echo from audio](/remove-echo-from-audio/) page focuses on that single job."
         }
       ]
     },
@@ -103,7 +103,7 @@
     {
       "id": "made-for",
       "title": "Recordings it is made for",
-      "body": "Any recorded speech can be cleaned. These are the situations where the difference is most obvious.",
+      "body": "Any recorded speech can be cleaned. These are the situations where the difference is most obvious. If your recording is split across separate speech clips — such as an intro, narration takes and an outro — or you want to join MP3 files and layer cleaned voice over music, use the browser-based [join audio online free MP3](/join-audio-online-free-mp3/) tool to merge or mix tracks locally with no upload.",
       "items": [
         {
           "title": "Podcast episodes",
@@ -265,6 +265,10 @@
     {
       "question": "How is this different from Adobe Podcast Enhance?",
       "answer": "Adobe's free Enhance tool allows up to 1 hour of processing a day, according to [a third-party roundup](https://thereisaitoolforthat.com/best-free-ai-tools-for-podcasters-to-remove-background-noise). AI Audio Enhancer has no daily cap and runs in your browser, but the free tool takes files of up to 20 minutes, so a longer episode fits Adobe's free limit more easily."
+    },
+    {
+      "question": "Can I join multiple clips or mix voice with music on this site?",
+      "answer": "The AI audio enhancer on this page cleans one speech recording at a time and is not meant for mixed songs. To combine an intro, narration takes and an outro — or layer a cleaned voice track over background music — use the free [join audio online free MP3](/join-audio-online-free-mp3/) tool. Both tools run locally in your browser with no sign-up and no upload."
     }
   ],
   "schema": {
@@ -357,6 +361,14 @@
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Adobe's free Enhance tool allows up to 1 hour of processing a day, according to a third-party roundup. AI Audio Enhancer has no daily cap and runs in your browser, but the free tool takes files of up to 20 minutes, so a longer episode fits Adobe's free limit more easily."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I join multiple clips or mix voice with music on this site?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The AI audio enhancer on this page cleans one speech recording at a time and is not meant for mixed songs. To combine an intro, narration takes and an outro — or layer a cleaned voice track over background music — use the free join audio online free MP3 tool. Both tools run locally in your browser with no sign-up and no upload."
             }
           }
         ]
