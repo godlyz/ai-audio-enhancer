@@ -15,6 +15,20 @@ import type { Route } from "./site-config";
 import { normalizeRoutePath } from "./site-config";
 import { contentFromRoute, sanitizePageContent, type PageContent } from "./content";
 
+export type SupplementalRouteSpec = {
+  path: string;
+  contentKey: string;
+  navLabel: string;
+};
+
+export const SUPPLEMENTAL_ROUTES: readonly SupplementalRouteSpec[] = [
+  {
+    path: "/join-audio-online-free-mp3/",
+    contentKey: "join-audio-online-free-mp3",
+    navLabel: "Join Audio",
+  },
+];
+
 export async function loadPageContent(key: string, route?: Route): Promise<PageContent> {
   const candidates = [key, normalizeRoutePath(route?.path ?? "/").slice(1) || "home"];
   for (const candidate of candidates) {
@@ -28,4 +42,21 @@ export async function loadPageContent(key: string, route?: Route): Promise<PageC
     }
   }
   return contentFromRoute(route);
+}
+
+export async function resolveSupplementalRoute(rawPath: string): Promise<Route | null> {
+  const normalized = normalizeRoutePath(rawPath);
+  const spec = SUPPLEMENTAL_ROUTES.find((entry) => normalizeRoutePath(entry.path) === normalized);
+  if (!spec) return null;
+  const content = await loadPageContent(spec.contentKey);
+  const canonical = content.canonical || spec.path;
+  return {
+    path: canonical,
+    contentKey: spec.contentKey,
+    title: content.title || content.h1,
+    description: content.description || content.heroText,
+    navLabel: spec.navLabel,
+    canonical,
+    index: true,
+  } as unknown as Route;
 }

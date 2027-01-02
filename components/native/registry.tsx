@@ -7,6 +7,7 @@ import type { PageContent } from "../../lib/content";
 import HomePage from "./HomePage";
 import NoiseRemovalPage from "./NoiseRemovalPage";
 import EchoRemovalPage from "./EchoRemovalPage";
+import JoinAudioPage from "./JoinAudioPage";
 import ContactPage from "./ContactPage";
 import CookiesPage from "./CookiesPage";
 import PricingPage from "./PricingPage";
@@ -28,6 +29,7 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/": HomePage,
   "/remove-background-noise-from-audio/": NoiseRemovalPage,
   "/remove-echo-from-audio/": EchoRemovalPage,
+  "/join-audio-online-free-mp3/": JoinAudioPage,
   "/contact/": ContactPage,
   "/cookies/": CookiesPage,
   "/pricing/": PricingPage,
