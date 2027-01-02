@@ -1242,6 +1242,7 @@
   "ogImage": "/images/home-podcaster.jpg",
   "brandLogo": "/brand/logo.svg",
   "footerNote": "An independent site run by its owner, not affiliated with Adobe, LALAL.AI or any other company named on these pages. Your recordings are processed in your browser and never uploaded.",
+  "attribution": false,
   "freeFirstLaunch": {
     "reason": "no_domain",
     "deferred": [
@@ -1251,6 +1252,8 @@
     ]
   },
   "analyticsTags": {
-    "ga4": "G-BM32P1X2MW"
+    "ga4": "G-BM32P1X2MW",
+    "clarity": "1025ybk7gxw",
+    "gtm": "GTM-TD97Q57Z"
   }
 }
