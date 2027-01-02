@@ -22,7 +22,7 @@
         },
         {
           "title": "Pro",
-          "body": "For a weekly podcast or steady voiceover work. $4.99 for your first month (regular price $9.99 a month), then $9.99 a month. Noise reduction and loudness normalization with more room per file."
+          "body": "For a weekly podcast or steady voiceover work. First month at the intro rate, then the regular monthly rate — both shown on the plan card. Noise reduction and loudness normalization with more room per file."
         },
         {
           "title": "Pro, billed yearly",
@@ -38,7 +38,7 @@
         },
         {
           "title": "60-Minute Pack",
-          "body": "One project, no subscription: 60 file minutes for $4.99, paid once."
+          "body": "One project, no subscription: 60 file minutes, paid once."
         }
       ]
     },
@@ -104,7 +104,7 @@
   "faq": [
     {
       "question": "When is my card charged?",
-      "answer": "At checkout for the period you pick, then again on the same date each month or each year until you cancel. New Pro monthly customers pay $4.99 for the first month and the regular price from the second month on."
+      "answer": "At checkout for the period you pick, then again on the same date each month or each year until you cancel. New Pro monthly customers pay the intro rate for the first month and the regular price from the second month on."
     },
     {
       "question": "How do I cancel?",
